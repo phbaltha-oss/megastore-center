@@ -63,6 +63,14 @@
   footer p { max-width: 640px; margin: 0 auto 8px; }
   .page-img { display:block; width:100%; max-width:760px; height:auto; border-radius:18px; margin:28px auto 0; box-shadow:0 12px 32px rgba(61,44,32,.18); }
   .page-img-caption { text-align:center; color:#7a6552; font-size:14px; margin:10px auto 0; }
+.sticky-cta{display:none}
+@media (max-width:640px){
+  body{padding-bottom:76px}
+  .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;align-items:center;justify-content:space-between;gap:12px;background:#fff;border-top:1px solid #eadfd2;box-shadow:0 -6px 20px rgba(61,44,32,.12);padding:10px 14px}
+  .sticky-cta .p{font-weight:800;color:#3d2c20;line-height:1.15;font-size:17px}
+  .sticky-cta .p small{display:block;font-weight:600;color:#6b5643;font-size:13px}
+  .sticky-cta a{background:#b56a45;color:#fff;font-weight:700;text-decoration:none;padding:13px 20px;border-radius:999px;font-size:16px;white-space:nowrap}
+}
 </style>
 <!-- Meta Pixel MegaStore Center -->
 <script>
@@ -313,5 +321,6 @@ document.addEventListener('DOMContentLoaded', function () {
   <p>© Skincare Descomplicado — Todos os direitos reservados.</p>
 </footer>
 
+<div class="sticky-cta"><div class="p">12x de R$ 20,37<small>ou R$ 197 à vista</small></div><a href="https://pay.kiwify.com.br/JxnvBD3">Quero me inscrever</a></div>
 </body>
 </html>
