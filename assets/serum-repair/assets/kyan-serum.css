@@ -271,3 +271,10 @@ p{margin:0}
 @media (min-width:761px){.cookie{bottom:16px}}
 .duo-foto.alta img{aspect-ratio:9/10;width:100%;height:auto;object-fit:cover;object-position:center 30%}
 @media (max-width:520px){.topo .btn{padding:10px 16px;font-size:.85rem;white-space:nowrap}.ficha{flex-wrap:nowrap}.ficha div{padding-right:12px;margin-right:12px}}
+.barra-topo .frete-destaque{color:#fff;font-weight:700;letter-spacing:.08em}
+.pagamento .frete-destaque{color:var(--ouro-claro);font-weight:700}
+.faixa-frete{display:inline-block;margin:14px auto 0;background:linear-gradient(135deg,#1fa65a,#2ecc71);color:#fff;font-family:var(--font-display);font-size:1rem;letter-spacing:.08em;padding:10px 22px;border-radius:999px;box-shadow:0 6px 18px rgba(31,166,90,.35)}
+.faixa-frete b{font-weight:700}
+.preco .frete-gratis{justify-self:start;margin-top:6px;background:#1fa65a;color:#fff;font-size:.82rem;font-weight:700;letter-spacing:.1em;text-transform:uppercase;padding:4px 12px;border-radius:999px}
+.barra-topo .frete-destaque{white-space:nowrap}
+.frete-mini{display:block;color:#3ddc84;font-weight:700;letter-spacing:.04em}
