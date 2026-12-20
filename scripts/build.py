@@ -487,6 +487,14 @@ def main():
         zh = os.path.join(ROOT, 'assets', avulsa)
         if os.path.isdir(zh):
             shutil.copytree(zh, os.path.join(OUT, avulsa))
+    # Previas temporarias (assets/preview-*) tambem em /<nome>/: base da pagina atual
+    # (CSS, imagens, videos e politicas) com index e carrossel da previa por cima.
+    for preview, original in (('preview-serum-repair', 'serum-repair'), ('preview-bumbum-bombom', 'bumbum-bombom')):
+        src_preview = os.path.join(ROOT, 'assets', preview)
+        if os.path.isdir(src_preview):
+            destino = os.path.join(OUT, preview)
+            shutil.copytree(os.path.join(ROOT, 'assets', original), destino, dirs_exist_ok=True, ignore=shutil.ignore_patterns('sitemap.xml'))
+            shutil.copytree(src_preview, destino, dirs_exist_ok=True)
     if LOJA.get('loja_ativa', True) is False:
         loja_inativa()
         return
