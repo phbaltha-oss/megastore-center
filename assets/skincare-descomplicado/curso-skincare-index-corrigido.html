@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Skincare Descomplicado — Aprenda a cuidar da sua pele sem complicação</title>
+<meta name="description" content="Curso online de skincare para mulheres de 30 a 60 anos: 18 aulas curtas, rotina simples, sem complicação. R$ 197, garantia de 7 dias.">
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; }
+  body { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; color: #4a3f35; background: #faf6f1; line-height: 1.65; }
+  .wrap { max-width: 860px; margin: 0 auto; padding: 0 20px; }
+  header.hero { background: linear-gradient(160deg, #f3e5d8 0%, #e8d3c0 55%, #d9bfa4 100%); text-align: center; padding: 64px 20px 56px; }
+  header.hero .badge { display: inline-block; background: #b56a45; color: #fff; font-size: 13px; font-weight: 700; letter-spacing: 1.5px; text-transform: uppercase; padding: 7px 16px; border-radius: 999px; margin-bottom: 22px; }
+  header.hero h1 { font-size: clamp(30px, 5.5vw, 48px); line-height: 1.2; color: #3d2c20; max-width: 700px; margin: 0 auto 18px; }
+  header.hero h1 span { color: #b56a45; }
+  header.hero p.sub { font-size: clamp(17px, 2.5vw, 21px); color: #5d4a38; max-width: 640px; margin: 0 auto 30px; }
+  .btn { display: inline-block; background: #b56a45; color: #fff; font-size: 19px; font-weight: 700; text-decoration: none; padding: 16px 42px; border-radius: 999px; box-shadow: 0 6px 20px rgba(181,106,69,.35); transition: transform .15s, background .15s; }
+  .btn:hover { background: #9e5a39; transform: translateY(-2px); }
+  .btn.small { font-size: 16px; padding: 13px 32px; }
+  .price-note { margin-top: 14px; font-size: 15px; color: #6b5643; }
+  section { padding: 52px 0; }
+  section.alt { background: #fff; }
+  h2 { font-size: clamp(24px, 4vw, 32px); color: #3d2c20; text-align: center; margin-bottom: 14px; line-height: 1.3; }
+  .lead { text-align: center; max-width: 640px; margin: 0 auto 30px; font-size: 17px; color: #6b5643; }
+  .cols { display: grid; grid-template-columns: 1fr 1fr; gap: 20px; }
+  @media (max-width: 640px) { .cols { grid-template-columns: 1fr; } }
+  .card { background: #fff; border: 1px solid #eadfd2; border-radius: 16px; padding: 26px 24px; }
+  section.alt .card { background: #faf6f1; }
+  .card h3 { font-size: 19px; color: #b56a45; margin-bottom: 12px; }
+  .card ul, .checklist ul { list-style: none; }
+  .card li, .checklist li { padding: 7px 0 7px 30px; position: relative; }
+  .card li::before, .checklist li::before { content: "✓"; position: absolute; left: 0; top: 7px; color: #b56a45; font-weight: 700; }
+  .card li.no::before { content: "✕"; color: #c0392b; }
+  .checklist { max-width: 640px; margin: 0 auto; }
+  .checklist li { font-size: 17px; }
+  .includes { display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px; margin-top: 28px; }
+  .inc { background: #fff; border: 1px solid #eadfd2; border-radius: 14px; padding: 22px 18px; text-align: center; }
+  .inc .num { font-size: 34px; font-weight: 800; color: #b56a45; }
+  .inc .lbl { font-size: 15px; color: #5d4a38; margin-top: 4px; }
+  .module { background: #fff; border: 1px solid #eadfd2; border-radius: 14px; margin-bottom: 14px; overflow: hidden; }
+  .module h3 { background: #f3e5d8; color: #3d2c20; font-size: 17px; padding: 14px 20px; }
+  .module h3 span { color: #b56a45; }
+  .module ul { list-style: none; padding: 8px 20px 12px; }
+  .module li { padding: 8px 0; border-bottom: 1px dashed #eadfd2; font-size: 15.5px; }
+  .module li:last-child { border-bottom: none; }
+  .module li b { color: #b56a45; margin-right: 6px; }
+  .price-box { background: #fff; border: 2px solid #b56a45; border-radius: 20px; max-width: 520px; margin: 0 auto; padding: 36px 30px; text-align: center; }
+  .price-box .old { color: #9a8a7a; text-decoration: line-through; font-size: 17px; }
+  .price-box .price { font-size: 52px; font-weight: 800; color: #3d2c20; line-height: 1.1; }
+  .price-box .price small { font-size: 22px; font-weight: 600; }
+  .price-box p { color: #6b5643; margin: 10px 0 22px; }
+  .guarantee { display: flex; gap: 18px; align-items: flex-start; background: #f3e5d8; border-radius: 16px; padding: 26px; max-width: 640px; margin: 28px auto 0; }
+  .guarantee .seal { font-size: 44px; line-height: 1; }
+  .guarantee h3 { color: #3d2c20; font-size: 19px; margin-bottom: 6px; }
+  .faq { max-width: 680px; margin: 0 auto; }
+  .faq details { background: #fff; border: 1px solid #eadfd2; border-radius: 12px; padding: 18px 20px; margin-bottom: 12px; }
+  .faq summary { font-weight: 700; color: #3d2c20; cursor: pointer; font-size: 16.5px; }
+  .faq p { margin-top: 10px; color: #5d4a38; }
+  .cta-final { text-align: center; background: linear-gradient(160deg, #f3e5d8, #e8d3c0); padding: 56px 20px; }
+  .cta-final h2 { margin-bottom: 10px; }
+  .cta-final p { max-width: 560px; margin: 0 auto 26px; color: #5d4a38; font-size: 17px; }
+  footer { text-align: center; padding: 28px 20px; font-size: 13.5px; color: #9a8a7a; }
+  footer p { max-width: 640px; margin: 0 auto 8px; }
+  .page-img { display:block; width:100%; max-width:760px; height:auto; border-radius:18px; margin:28px auto 0; box-shadow:0 12px 32px rgba(61,44,32,.18); }
+  .page-img-caption { text-align:center; color:#7a6552; font-size:14px; margin:10px auto 0; }
+.sticky-cta{display:none}
+@media (max-width:640px){
+  body{padding-bottom:76px}
+  .sticky-cta{display:flex;position:fixed;left:0;right:0;bottom:0;z-index:50;align-items:center;justify-content:space-between;gap:12px;background:#fff;border-top:1px solid #eadfd2;box-shadow:0 -6px 20px rgba(61,44,32,.12);padding:10px 14px}
+  .sticky-cta .p{font-weight:800;color:#3d2c20;line-height:1.15;font-size:17px}
+  .sticky-cta .p small{display:block;font-weight:600;color:#6b5643;font-size:13px}
+  .sticky-cta a{background:#b56a45;color:#fff;font-weight:700;text-decoration:none;padding:13px 20px;border-radius:999px;font-size:16px;white-space:nowrap}
+}
+
+  .pay-line{margin-top:12px;font-size:16px;font-weight:700;color:#3d2c20}
+  .pay-line .pix{background:#e6f4ea;color:#137333;padding:2px 10px;border-radius:999px}
+  .trust-line{margin-top:10px;font-size:14px;color:#6b5643}
+  .placeholder{border:2px dashed #b56a45;border-radius:16px;padding:26px;text-align:center;color:#6b5643;background:#fff8f2;max-width:680px;margin:0 auto}
+</style>
+<!-- Meta Pixel MegaStore Center -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;
+n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,
+document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '2207240820002051');
+fbq('track', 'PageView');
+fbq('track', 'ViewContent', {content_name: 'Skincare Descomplicado', content_type: 'product', value: 197.00, currency: 'BRL'});
+document.addEventListener('DOMContentLoaded', function () {
+  document.querySelectorAll('a[href*="pay.kiwify.com.br"]').forEach(function (a) {
+    a.addEventListener('click', function () {
+      fbq('track', 'InitiateCheckout', {content_name: 'Skincare Descomplicado', value: 197.00, currency: 'BRL'});
+    });
+  });
+});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=2207240820002051&ev=PageView&noscript=1"/></noscript>
+</head>
+<body>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="badge">Curso online • Para mulheres de 30 a 60 anos</span>
+    <h1>Skincare <span>Descomplicado</span></h1>
+    <p class="sub">Aprenda, de uma vez por todas, a cuidar da sua pele com uma rotina simples, que cabe na sua vida — e no seu bolso. Sem complicação, sem gastar à toa e sem precisar entender de cosméticos.</p>
+    <a class="btn" href="#comprar">Quero começar agora</a>
+    <p class="pay-line">12x de R$ 20,37 ou R$ 197 à vista</p>
+    <p class="price-note"><span class="pix">Pix</span> boleto ou cartão em até 12x • Acesso imediato • Garantia de 7 dias</p>
+    <img class="page-img" src="hero-rotina.webp" width="1400" height="467" fetchpriority="high" decoding="async" alt="Mulher cuidando da pele com uma rotina simples em casa" loading="eager">
+  </div>
+</header>
+
+<section>
+  <div class="wrap">
+    <h2>Você se reconhece em alguma dessas situações?</h2>
+    <div class="checklist">
+      <ul>
+        <li>Você já comprou produtos de skincare e não soube direito como usar.</li>
+        <li>Você não sabe qual é o seu tipo de pele — e compra sempre no chute.</li>
+        <li>Sua rotina parece complicada demais, e você acaba desistindo no meio do caminho.</li>
+        <li>Você sente que gasta dinheiro com produtos que não fazem diferença.</li>
+        <li>Você quer cuidar melhor da pele, mas não sabe por onde começar.</li>
+      </ul>
+    </div>
+    <p class="lead" style="margin-top:28px;">Se você respondeu "sim" para alguma delas, este curso foi feito para você. Aqui, você aprende o básico bem feito — passo a passo, em linguagem simples, sem termos difíceis.</p>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>Para quem é — e para quem não é</h2>
+    <div class="cols">
+      <div class="card">
+        <h3>✓ Este curso é para você se…</h3>
+        <ul>
+          <li>Você é mulher, tem entre 30 e 60 anos e quer aprender a cuidar da pele.</li>
+          <li>Você nunca fez um curso de skincare ou está começando do zero.</li>
+          <li>Você quer uma rotina simples, prática e que caiba no seu bolso.</li>
+          <li>Você quer entender o que realmente precisa — e parar de gastar à toa.</li>
+          <li>Você prefere aprender no seu ritmo, com aulas curtas e diretas.</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>✕ Este curso não é para você se…</h3>
+        <ul>
+          <li class="no">Você já é profissional da área de estética ou dermatologia.</li>
+          <li class="no">Você procura tratamento para acne, melasma ou qualquer doença de pele — isso é assunto para consulta com dermatologista.</li>
+          <li class="no">Você espera uma fórmula mágica ou resultado imediato: skincare é cuidado e constância, não milagre.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>O que você vai aprender</h2>
+    <p class="lead">Em 18 aulas curtas, de 5 a 10 minutos cada, você vai do zero até a sua rotina pronta.</p>
+    <img class="page-img" src="produtos-ordem.webp" width="1200" height="800" decoding="async" alt="Produtos de skincare organizados na ordem certa da rotina" loading="lazy">
+    <p class="page-img-caption">Limpeza, hidratação e proteção — poucos produtos, na ordem certa.</p>
+    <div class="checklist">
+      <ul>
+        <li>Descobrir o seu tipo de pele em casa, sem complicação.</li>
+        <li>Montar a rotina da manhã e a rotina da noite, passo a passo.</li>
+        <li>Entender o que é indispensável — e o que é opcional.</li>
+        <li>Escolher entre sérum, creme e óleo, e saber quando usar cada um.</li>
+        <li>Usar o protetor solar do jeito certo, sem erro.</li>
+        <li>Evitar os 7 erros mais comuns e os mitos que fazem você gastar à toa.</li>
+        <li>Montar a sua rotina personalizada, com um plano de 21 dias para seguir.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="alt">
+  <div class="wrap">
+    <h2>O que está incluído</h2>
+    <div class="includes">
+      <div class="inc"><div class="num">18</div><div class="lbl">aulas em vídeo, curtas e diretas (5 a 10 min cada)</div></div>
+      <div class="inc"><div class="num">7</div><div class="lbl">módulos organizados, do básico à rotina pronta</div></div>
+      <div class="inc"><div class="num">4</div><div class="lbl">materiais de apoio para baixar e usar sempre</div></div>
+      <div class="inc"><div class="num">21</div><div class="lbl">dias de plano prático para colocar a rotina em prática</div></div>
+    </div>
+    <img class="page-img" src="aulas-tablet.webp" width="1200" height="800" decoding="async" alt="Aluna assistindo às aulas do curso no tablet, com checklist ao lado" loading="lazy">
+    <p class="page-img-caption">Aulas curtas para assistir no seu ritmo, com materiais para acompanhar.</p>
+    <div style="max-width:640px;margin:28px auto 0;">
+      <div class="card">
+        <h3>Materiais inclusos</h3>
+        <ul>
+          <li><strong>Apostila em PDF</strong> — todo o conteúdo do curso resumido, para consultar quando quiser.</li>
+          <li><strong>Checklist da rotina</strong> — para acompanhar a sua rotina da manhã e da noite, dia após dia.</li>
+          <li><strong>Guia simples de ativos</strong> — o que é cada ativo, para que serve e quando usar, em linguagem simples.</li>
+          <li><strong>Planilha de rotina de 21 dias</strong> — para organizar a sua rotina e acompanhar a sua evolução.</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Conteúdo do curso — módulo por módulo</h2>
+    <p class="lead">Assista na ordem, no seu ritmo. Cada aula tem de 5 a 10 minutos.</p>
+
+    <div class="module">
+      <h3><span>Módulo 0 —</span> Boas-vindas</h3>
+      <ul>
+        <li><b>Aula 1</b> Bem-vinda ao Skincare Descomplicado</li>
+        <li><b>Aula 2</b> Como assistir e usar o material</li>
+        <li><b>Aula 3</b> O que você vai conseguir ao final</li>
+      </ul>
+    </div>
+
+    <div class="module">
+      <h3><span>Módulo 1 —</span> Entendendo sua pele</h3>
+      <ul>
+        <li><b>Aula 4</b> Quais são os tipos de pele</li>
+        <li><b>Aula 5</b> Como descobrir o seu tipo de pele em casa</li>
+        <li><b>Aula 6</b> Pele madura, pele sensível e pele oleosa: o que muda na rotina</li>
+      </ul>
+    </div>
+
+    <div class="module">
+      <h3><span>Módulo 2 —</span> A rotina básica</h3>
+      <ul>
+        <li><b>Aula 7</b> A rotina da manhã, passo a passo</li>
+        <li><b>Aula 8</b> A rotina da noite, passo a passo</li>
+        <li><b>Aula 9</b> O que é indispensável e o que é opcional</li>
+      </ul>
+    </div>
+
+    <div class="module">
+      <h3><span>Módulo 3 —</span> Hidratação e cuidado diário</h3>
+      <ul>
+        <li><b>Aula 10</b> Por que hidratar faz diferença</li>
+        <li><b>Aula 11</b> Sérum, creme e óleo: qual usar e quando</li>
+        <li><b>Aula 12</b> Como montar uma rotina que cabe no seu bolso</li>
+      </ul>
+    </div>
+
+    <div class="module">
+      <h3><span>Módulo 4 —</span> Proteção e prevenção</h3>
+      <ul>
+        <li><b>Aula 13</b> Protetor solar sem erro</li>
+        <li><b>Aula 14</b> Hábitos do dia a dia que ajudam a pele</li>
+        <li><b>Aula 15</b> O que envelhece a pele mais rápido</li>
+      </ul>
+    </div>
+
+    <div class="module">
+      <h3><span>Módulo 5 —</span> Erros e mitos</h3>
+      <ul>
+        <li><b>Aula 16</b> Os 7 erros mais comuns no skincare</li>
+        <li><b>Aula 17</b> Mitos que te fazem gastar à toa</li>
+      </ul>
+    </div>
+
+    <div class="module">
+      <h3><span>Módulo 6 —</span> Sua rotina pronta</h3>
+      <ul>
+        <li><b>Aula 18</b> Montando sua rotina personalizada + plano de 21 dias</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+
+<section>
+  <div class="wrap">
+    <h2>O que as alunas dizem</h2>
+    <!-- INTERNO: substituir pelos depoimentos reais (nome, cidade e autorização) antes de publicar. Nunca inventar. -->
+    <div class="placeholder">[ESPAÇO RESERVADO — inserir aqui 3 depoimentos reais de alunas, com autorização. Enquanto não houver, não publicar esta seção.]</div>
+  </div>
+</section>
+
+<section class="alt" id="comprar">
+  <div class="wrap">
+    <h2>Comece hoje a cuidar da sua pele</h2>
+    <div class="price-box">
+      <p style="margin:0 0 6px;"><strong>Skincare Descomplicado — acesso completo</strong></p>
+      <div class="price"><small>12x de R$</small> 20,37</div>
+      <p style="margin:0 0 6px;font-size:18px;">ou <strong>R$ 197 à vista</strong></p>
+      <p>Acesso imediato após a confirmação do pagamento<br>18 aulas + apostila + checklist + guia de ativos + planilha de 21 dias</p>
+      <a class="btn" href="https://pay.kiwify.com.br/JxnvBD3">Quero me inscrever — 12x de R$ 20,37</a>
+      <p class="pay-line"><span class="pix">Pix</span> boleto ou cartão em até 12x</p>
+      <p class="trust-line">Compra segura • Pagamento processado pela Kiwify • Acesso imediato • Garantia de 7 dias</p>
+    </div>
+    <div class="guarantee">
+      <div class="seal">🛡️</div>
+      <div>
+        <h3>Garantia incondicional de 7 dias</h3>
+        <p>Você tem 7 dias para assistir às aulas e conhecer o curso. Se não for o que você esperava, pode pedir o reembolso dentro desse prazo, conforme as regras da plataforma. Sem letras miúdas, sem constrangimento.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <h2>Perguntas frequentes</h2>
+    <div class="faq">
+      <details>
+        <summary>Preciso saber algo antes de começar?</summary>
+        <p>Não. O curso foi feito para quem está começando do zero. Você não precisa saber nada sobre skincare: a gente explica tudo em linguagem simples, passo a passo, desde a primeira aula.</p>
+      </details>
+      <details>
+        <summary>Preciso comprar muitos produtos para fazer o curso?</summary>
+        <p>Não. Uma das aulas ensina justamente como montar uma rotina que cabe no seu bolso, com o essencial. Você vai aprender o que é indispensável e o que é opcional — e a Aula 9 mostra que uma rotina boa não precisa de muitos produtos.</p>
+      </details>
+      <details>
+        <summary>O curso serve para pele madura ou pele sensível?</summary>
+        <p>Sim. A Aula 6 explica o que muda na rotina para pele madura, pele sensível e pele oleosa, e a última aula ajuda você a montar a sua rotina personalizada, de acordo com o seu tipo de pele.</p>
+      </details>
+      <details>
+        <summary>Como eu assisto às aulas?</summary>
+        <p>Depois da confirmação do pagamento, você recebe o acesso à área de alunas. As aulas são em vídeo, curtas (de 5 a 10 minutos cada), e você pode assistir quando e onde quiser, no celular, no tablet ou no computador, no seu ritmo.</p>
+      </details>
+      <details>
+        <summary>E se eu não gostar do curso?</summary>
+        <p>Você tem garantia de 7 dias. Se não for o que você esperava, pode pedir o reembolso dentro desse prazo, conforme as regras da Kiwify.</p>
+      </details>
+
+      <details>
+        <summary>Quais são as formas de pagamento?</summary>
+        <p>Você pode pagar no Pix, no boleto ou no cartão em até 12x de R$ 20,37. À vista, o curso custa R$ 197. O pagamento é processado pela Kiwify, em ambiente seguro.</p>
+      </details>
+      <details>
+        <summary>Quando recebo o acesso?</summary>
+        <p>Logo após a confirmação do pagamento. No Pix e no cartão, a confirmação costuma ser imediata; no boleto, pode levar 1 a 2 dias úteis.</p>
+      </details>
+      <details>
+        <summary>O curso promete resultado em X dias?</summary>
+        <p>Não. É um curso educativo para montar uma rotina simples e constante. Ele não trata acne, melasma ou doenças de pele — isso é assunto para dermatologista.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<div class="cta-final">
+  <div class="wrap">
+    <h2>Sua pele merece esse cuidado — e você merece aprender sem complicação</h2>
+    <p>18 aulas curtas, uma rotina pronta e materiais para acompanhar você todos os dias. Comece hoje.</p>
+    <a class="btn" href="https://pay.kiwify.com.br/JxnvBD3">Quero o Skincare Descomplicado — 12x de R$ 20,37</a>
+  </div>
+</div>
+
+<footer>
+  <p>Skincare Descomplicado é um curso educativo sobre rotina de cuidados com a pele. Ele não substitui a consulta com dermatologista e não trata acne, melasma ou qualquer doença de pele. Os resultados variam de pessoa para pessoa e dependem da constância na rotina.</p>
+  <p>© Skincare Descomplicado — Todos os direitos reservados.</p>
+</footer>
+
+
+<!-- WHATSAPP (proposta, não publicar sem número dedicado aprovado):
+<a href="https://wa.me/55DDDNUMERO?text=Ol%C3%A1!%20Tenho%20uma%20d%C3%BAvida%20sobre%20o%20Skincare%20Descomplicado." target="_blank" rel="noopener">Dúvidas? Fale com a gente no WhatsApp (seg a sex, horário comercial)</a>
+-->
+<div class="sticky-cta"><div class="p">12x de R$ 20,37<small>ou R$ 197 à vista</small></div><a href="https://pay.kiwify.com.br/JxnvBD3">Quero me inscrever</a></div>
+</body>
+</html>
