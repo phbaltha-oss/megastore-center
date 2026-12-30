@@ -1884,5 +1884,470 @@
    "pote",
    "potes"
   ]
+ },
+ {
+  "slug": "erectmonster",
+  "nome": "ErectMonster 60 cápsulas",
+  "cat": "Bem-estar Masculino",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  },
+  "destaque": "Energia e vigor · 60 cápsulas",
+  "desc": "ErectMonster é o suplemento alimentar em cápsulas da Kromus para o homem que quer mais energia e vigor físico no dia a dia. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme a recomendação do rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Pessoas em tratamento de saúde, com pressão alta ou problemas cardíacos devem consultar um profissional antes do consumo."
+  ],
+  "para": "homens com rotina puxada que sentem falta de pique no fim do dia.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "erectultra",
+  "nome": "ErectUltra 60 cápsulas",
+  "cat": "Bem-estar Masculino",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  },
+  "destaque": "Disposição masculina · 60 cápsulas",
+  "desc": "ErectUltra é o suplemento alimentar em cápsulas da Kromus pensado para a disposição masculina, com um hábito simples de uso diário. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Pessoas em tratamento de saúde, com pressão alta ou problemas cardíacos devem consultar um profissional antes do consumo."
+  ],
+  "para": "homens que querem se sentir com mais energia e disposição na rotina.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "erectazul",
+  "nome": "Erectazul 60 cápsulas",
+  "cat": "Bem-estar Masculino",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "2 cápsulas ao dia · 60 cápsulas",
+  "desc": "Erectazul é o suplemento alimentar em cápsulas da Kromus para homens que buscam energia e bem-estar diário. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Consuma 2 cápsulas ao dia, conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Pessoas em tratamento de saúde, com pressão alta ou problemas cardíacos devem consultar um profissional antes do consumo."
+  ],
+  "para": "homens acima dos 30 anos que querem manter a vitalidade e o ritmo do dia a dia.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "2 cápsulas ao dia",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "erectmax",
+  "nome": "Erectmax Gotas 30 ml",
+  "cat": "Bem-estar Masculino",
+  "tipo": "gotas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Em gotas · frasco de 30 ml",
+  "desc": "Erectmax é o suplemento alimentar em gotas da Kromus para o bem-estar masculino diário, prático para quem prefere não tomar cápsulas. Fórmula exclusiva Kromus, frasco de 30 ml.",
+  "sobre": [
+   "Dilua as gotas em água, conforme a recomendação do rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Pessoas em tratamento de saúde, com pressão alta ou problemas cardíacos devem consultar um profissional antes do consumo."
+  ],
+  "para": "homens que querem mais disposição com um hábito rápido e discreto.",
+  "itens": [
+   "Frasco de 30 ml com conta-gotas",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar líquido"
+  ],
+  "unidade": [
+   "frasco",
+   "frascos"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "slug": "erectto-energy",
+  "nome": "Erectto Energy 150 g",
+  "cat": "Bem-estar Masculino",
+  "tipo": "soluvel",
+  "kits": {
+   "2": 3,
+   "3": 4
+  },
+  "destaque": "Energia e performance · 150 g",
+  "desc": "Erectto Energy é o suplemento em pó da Kromus para dar mais energia e vigor físico ao homem que treina ou tem rotina intensa. Pote de 150 g. Fórmula exclusiva Kromus.",
+  "sobre": [
+   "Dissolva uma porção em água, conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Pessoas em tratamento de saúde, com pressão alta ou problemas cardíacos devem consultar um profissional antes do consumo."
+  ],
+  "para": "homens que querem mais energia para treinar e encarar o dia.",
+  "itens": [
+   "Suplemento em pó",
+   "Pote de 150 g",
+   "Uso diário",
+   "Fórmula exclusiva Kromus"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "iron-man",
+  "nome": "Iron Man 60 cápsulas",
+  "cat": "Bem-estar Masculino",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Energia e foco · 60 cápsulas",
+  "desc": "Iron Man é o suplemento alimentar em cápsulas da Kromus para o homem que quer energia, foco e resistência na rotina. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Pessoas em tratamento de saúde, com pressão alta ou problemas cardíacos devem consultar um profissional antes do consumo."
+  ],
+  "para": "homens ativos que treinam, trabalham muito e querem manter o ritmo.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "ormone-plus",
+  "nome": "Ormone Plus 60 cápsulas",
+  "cat": "Bem-estar Masculino",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  },
+  "destaque": "Vitalidade masculina · 60 cápsulas",
+  "desc": "Ormone Plus é o suplemento alimentar em cápsulas da Kromus para o homem que quer cuidar da vitalidade e da disposição com o passar dos anos. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Pessoas em tratamento de saúde, com pressão alta ou problemas cardíacos devem consultar um profissional antes do consumo."
+  ],
+  "para": "homens a partir dos 35 anos que sentem a energia diminuir e querem um cuidado diário.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "potensex",
+  "nome": "Potensex 60 cápsulas",
+  "cat": "Bem-estar Masculino",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  },
+  "destaque": "Energia e vitalidade · 60 cápsulas",
+  "desc": "Potensex é o suplemento alimentar em cápsulas da Kromus para energia e vitalidade no dia a dia. Fórmula exclusiva Kromus, pote com 60 cápsulas.",
+  "sobre": [
+   "Uso diário conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Pessoas em tratamento de saúde, com pressão alta ou problemas cardíacos devem consultar um profissional antes do consumo."
+  ],
+  "para": "homens que querem mais pique e bem-estar na rotina.",
+  "itens": [
+   "60 cápsulas por pote",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "testorax-500",
+  "nome": "Testorax 500 60 cápsulas",
+  "cat": "Bem-estar Masculino",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "500 mg por cápsula · 60 cápsulas",
+  "desc": "Testorax 500 é o suplemento alimentar em cápsulas da Kromus para o homem que quer disposição, vigor e energia para treinar e viver bem. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Ingira as cápsulas com água, de preferência após as refeições, conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Pessoas em tratamento de saúde, com pressão alta ou problemas cardíacos devem consultar um profissional antes do consumo."
+  ],
+  "para": "homens que treinam e querem complementar a rotina com um suplemento diário.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "vigorforce",
+  "nome": "Vigorforce 60 cápsulas",
+  "cat": "Bem-estar Masculino",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Vigor e bem-estar · 60 cápsulas",
+  "desc": "Vigorforce é o suplemento alimentar em cápsulas da Kromus para o homem que busca vigor e bem-estar diário. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Pessoas em tratamento de saúde, com pressão alta ou problemas cardíacos devem consultar um profissional antes do consumo."
+  ],
+  "para": "homens que querem se sentir mais dispostos e confiantes no dia a dia.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "viril-power",
+  "nome": "Viril Power 150 g sabor Blue Ice",
+  "cat": "Bem-estar Masculino",
+  "tipo": "soluvel",
+  "kits": {
+   "2": 3,
+   "3": 4
+  },
+  "destaque": "Mais energia · sabor Blue Ice",
+  "desc": "Viril Power é o suplemento em pó da Kromus, sabor Blue Ice, para quem quer mais energia e vigor físico. Pote de 150 g, um scoop de 3 g por dia. Fórmula exclusiva Kromus.",
+  "sobre": [
+   "Misture 1 scoop (3 g) em água uma vez ao dia, conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Pessoas em tratamento de saúde, com pressão alta ou problemas cardíacos devem consultar um profissional antes do consumo."
+  ],
+  "para": "homens que treinam e querem uma rotina com mais energia.",
+  "itens": [
+   "Suplemento em pó",
+   "Sabor Blue Ice",
+   "Pote de 150 g",
+   "Fórmula exclusiva Kromus"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "virility-max",
+  "nome": "Virility Max Booster 60 cápsulas",
+  "cat": "Bem-estar Masculino",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Força, energia e vigor · 60 cápsulas",
+  "desc": "Virility Max Booster é o suplemento alimentar em cápsulas da Kromus para força, energia e vigor no dia a dia. Fórmula exclusiva Kromus, 60 cápsulas.",
+  "sobre": [
+   "Uso diário conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Pessoas em tratamento de saúde, com pressão alta ou problemas cardíacos devem consultar um profissional antes do consumo."
+  ],
+  "para": "homens com rotina intensa que querem manter a energia em alta.",
+  "itens": [
+   "60 cápsulas por pote",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "intense-fire",
+  "nome": "IntenseFire 150 g sabor Morango",
+  "cat": "Linha Femme",
+  "tipo": "soluvel",
+  "kits": {
+   "2": 3,
+   "3": 4
+  },
+  "destaque": "Disposição feminina · sabor morango",
+  "desc": "IntenseFire é o suplemento em pó da Kromus para a mulher que quer mais disposição e bem-estar, inclusive nos momentos a dois. Sabor morango, pote de 150 g. Fórmula exclusiva Kromus.",
+  "sobre": [
+   "Misture uma porção em água, conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Pessoas em tratamento de saúde, com pressão alta ou problemas cardíacos devem consultar um profissional antes do consumo."
+  ],
+  "para": "mulheres que sentem a rotina pesar e querem recuperar a energia e o bem-estar.",
+  "itens": [
+   "Suplemento em pó",
+   "Sabor morango",
+   "Pote de 150 g",
+   "Fórmula exclusiva Kromus"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
  }
 ]
