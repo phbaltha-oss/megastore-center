@@ -124,3 +124,11 @@ KYAN = [
          desc='Zero Hair, óleo corporal Kyan em frasco de 30 ml com conta-gotas.',
          itens=['Frasco de 30 ml com conta-gotas', 'Uso corporal']),
 ]
+
+# Linhas novas (geradas a partir das pastas de produtos) ficam em config/marcas_novos.json
+import json as _json, os as _os
+_nv = _os.path.join(_os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))), 'config', 'marcas_novos.json')
+if _os.path.exists(_nv):
+    for _p in _json.load(open(_nv, encoding='utf-8')):
+        _p['unidade'] = tuple(_p.get('unidade', ('pote', 'potes')))
+        KROMUS.append(_p)
