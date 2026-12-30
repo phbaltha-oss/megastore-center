@@ -244,6 +244,10 @@ def header(b):
 <nav class="nav" aria-label="Categorias"><a href="/kyan/#produtos">Todos</a>{nav}<a href="/kyan/#produtos">Mais vendidos</a></nav>
 </header>'''
 
+WA = '5521959157482'
+WA_BTN = '''<a id="wa-btn" href="https://wa.me/5521959157482" target="_blank" rel="noopener" aria-label="Tire suas dúvidas pelo WhatsApp" style="position:fixed;right:18px;bottom:18px;z-index:999;display:flex;align-items:center;gap:8px;background:#25D366;color:#fff;font:600 14px/1 Inter,sans-serif;padding:12px 16px;border-radius:999px;box-shadow:0 6px 20px rgba(0,0,0,.25);text-decoration:none"><svg width="22" height="22" viewBox="0 0 32 32" fill="#fff" aria-hidden="true"><path d="M16 3C9 3 3.3 8.6 3.3 15.6c0 2.5.7 4.8 2 6.8L3 29l6.8-2.2c1.9 1.1 4 1.6 6.2 1.6 7 0 12.7-5.6 12.7-12.6S23 3 16 3zm0 23c-2 0-3.9-.6-5.5-1.6l-.4-.2-4 1.3 1.3-3.9-.3-.4c-1.1-1.7-1.7-3.6-1.7-5.6C5.4 9.9 10.2 5.2 16 5.2s10.6 4.7 10.6 10.4S21.8 26 16 26zm5.8-7.8c-.3-.2-1.9-.9-2.2-1-.3-.1-.5-.2-.7.2-.2.3-.8 1-1 1.2-.2.2-.4.2-.7.1-.3-.2-1.4-.5-2.6-1.6-1-.9-1.6-1.9-1.8-2.2-.2-.3 0-.5.1-.7l.5-.6c.2-.2.2-.4.3-.6.1-.2 0-.4 0-.6l-1-2.4c-.3-.6-.5-.5-.7-.5h-.6c-.2 0-.6.1-.9.4-.3.3-1.2 1.1-1.2 2.7s1.2 3.2 1.4 3.4c.2.2 2.4 3.6 5.8 5 .8.3 1.4.5 1.9.7.8.3 1.5.2 2.1.1.6-.1 1.9-.8 2.2-1.5.3-.7.3-1.4.2-1.5-.1-.2-.3-.3-.6-.4z"/></svg><span>Dúvidas?</span></a>
+<script>(function(){try{var a=document.getElementById('wa-btn');var h=document.querySelector('main h1');var t=h?h.textContent.trim():'';var m='Olá! Vim pelo site da __LOJA__'+(t&&!/^Kromus|^Kyan/.test(t)?' e tenho uma dúvida sobre '+t:' e tenho uma dúvida')+'.';a.href='https://wa.me/5521959157482?text='+encodeURIComponent(m)}catch(e){}})();</script>'''
+
 def footer(b):
     B = BRANDS[b]
     marca = (f'<img src="/kromus/img/logo.webp" alt="Kromus Suplementos" style="height:56px;width:auto;align-self:flex-start">' if b == 'kromus'
@@ -254,8 +258,8 @@ def footer(b):
 <div>{marca}<span>{'Suplementos produzidos, rotulados e enviados por nós.' if b=='kromus' else 'Dermocosméticos para rosto, corpo e cabelos.'} Instagram e TikTok: {B['social']}</span></div>
 <div><b>Produtos</b>{cats}</div>
 <div><b>Institucional</b><a href="/{b}/politica-de-privacidade.html">Política de privacidade</a><a href="/{b}/trocas-e-reembolso.html">Trocas e devoluções</a><a href="/{b}/frete-e-entrega.html">Frete e entrega</a><a href="/{b}/termos-de-uso.html">Termos de uso</a><a href="/{b}/contato.html">Contato</a></div>
-<div><b>Atendimento</b><span>{B['email']}</span><span>Segunda a sexta, horário comercial</span><b style="margin-top:8px">Conheça também</b>{outra}</div>
-</div><div class="wrap legal">{EMPRESA}. {B['aviso']} © 2026 {B['nome']}.</div></footer>'''
+<div><b>Atendimento</b><a href="https://wa.me/{WA}" target="_blank" rel="noopener">WhatsApp (21) 95915-7482</a><span>{B['email']}</span><span>Segunda a sexta, horário comercial</span><b style="margin-top:8px">Conheça também</b>{outra}</div>
+</div><div class="wrap legal">{EMPRESA}. {B['aviso']} © 2026 {B['nome']}.</div></footer>''' + WA_BTN.replace('__LOJA__', B['nome'])
 
 def slug(s):
     import unicodedata, re
@@ -452,7 +456,7 @@ def docs(b):
 <h2>Preços e disponibilidade</h2><p>Os preços valem para compras pelo site e podem mudar sem aviso. O valor cobrado é o exibido no checkout no momento da compra. Produtos esgotados não podem ser comprados.</p>
 <h2>Uso dos produtos</h2><p>Siga as orientações do rótulo. {B['aviso']}</p>
 <h2>Contato</h2><p>{em}</p>'''),
-     'contato.html': ('Contato', f'''<p>Fale com a nossa equipe pelo e-mail <b style="user-select:all">{em}</b>.</p><p>Atendimento de segunda a sexta, em horário comercial. Respondemos em até 1 dia útil.</p>
+     'contato.html': ('Contato', f'''<p>Fale com a nossa equipe pelo WhatsApp <a href="https://wa.me/5521959157482" target="_blank" rel="noopener"><b>(21) 95915-7482</b></a> ou pelo e-mail <b style="user-select:all">{em}</b>.</p><p>Atendimento de segunda a sexta, em horário comercial. Respondemos em até 1 dia útil.</p>
 <p>{EMPRESA}</p><p>Instagram e TikTok: {B['social']}</p>'''),
     }
 
