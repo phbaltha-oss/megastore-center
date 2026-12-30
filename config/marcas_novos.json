@@ -1170,5 +1170,483 @@
    5,
    6
   ]
+ },
+ {
+  "slug": "audiomax",
+  "nome": "AudioMax Gotas 30 ml",
+  "cat": "Audição",
+  "tipo": "gotas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Bem-estar auditivo · gotas 30 ml",
+  "desc": "AudioMax é o suplemento alimentar em gotas da Kromus para quem quer incluir o cuidado com o bem-estar auditivo na rotina. Fórmula exclusiva Kromus, frasco de 30 ml com conta-gotas.",
+  "sobre": [
+   "Dilua as gotas em água, conforme a recomendação do rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "adultos que convivem com ambientes barulhentos, fones de ouvido ou que querem dar mais atenção aos ouvidos no dia a dia.",
+  "itens": [
+   "Frasco de 30 ml com conta-gotas",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar líquido"
+  ],
+  "unidade": [
+   "frasco",
+   "frascos"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "slug": "fertilvita-mulher",
+  "nome": "FertilVita Mulher 60 cápsulas",
+  "cat": "Fertilidade",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Saúde da mulher · 60 cápsulas",
+  "desc": "FertilVita Mulher é o suplemento alimentar em cápsulas da Kromus pensado para a mulher que está planejando a família e quer cuidar do corpo nessa fase. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo. Converse com seu médico sobre o seu planejamento.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "mulheres que estão se preparando para engravidar e querem complementar a alimentação nessa etapa.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "sperm-active",
+  "nome": "Sperm Active 60 cápsulas",
+  "cat": "Fertilidade",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Vitalidade masculina · 60 cápsulas",
+  "desc": "Sperm Active é o suplemento alimentar em cápsulas da Kromus para o homem que está planejando a família e quer cuidar da vitalidade e da disposição. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo. Converse com seu médico sobre o seu planejamento.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "homens que querem ter filhos e buscam reforçar os hábitos saudáveis nessa fase.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "virilux-max",
+  "nome": "Virilux Max 60 cápsulas",
+  "cat": "Fertilidade",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  },
+  "destaque": "Vigor e disposição · 60 cápsulas",
+  "desc": "Virilux Max é o suplemento alimentar em cápsulas da linha Kromus Elite para o homem que quer vigor e disposição na rotina, inclusive no planejamento da família. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme a recomendação do rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "homens com rotina intensa que querem cuidar da vitalidade com um hábito diário.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "memo-activ",
+  "nome": "Memo Activ 60 cápsulas",
+  "cat": "Foco",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Memória e concentração · 60 cápsulas",
+  "desc": "Memo Activ é o suplemento alimentar em cápsulas da Kromus para quem precisa de memória e concentração em dia: estudos, trabalho e rotina cheia. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo, de preferência pela manhã.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "estudantes, concurseiros e profissionais que querem manter o foco ao longo do dia.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "meno-control",
+  "nome": "Meno Control 60 cápsulas",
+  "cat": "Menopausa",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Saúde da mulher · 60 cápsulas",
+  "desc": "Meno Control é o suplemento alimentar em cápsulas da Kromus para a mulher que está passando pelo climatério e pela menopausa e quer atravessar essa fase com mais bem-estar. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo. Não substitui o acompanhamento ginecológico.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "mulheres a partir dos 40 anos que querem cuidar de si nas mudanças dessa fase da vida.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "nervoflan",
+  "nome": "Nervoflan 60 cápsulas",
+  "cat": "Nervos e mobilidade",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Linha nervos · 60 cápsulas",
+  "desc": "Nervoflan é o suplemento alimentar em cápsulas da Kromus para quem quer cuidar dos nervos, das articulações e dos ossos com um único hábito diário. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme a recomendação do rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "adultos que sentem o peso da rotina na coluna, nas pernas e nas articulações e querem um cuidado diário.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "serenus",
+  "nome": "Serenus 60 cápsulas",
+  "cat": "Calma e sono",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  },
+  "destaque": "Noites tranquilas · 60 cápsulas",
+  "desc": "Serenus é o suplemento alimentar em cápsulas da Kromus para quem quer desacelerar no fim do dia e ter noites mais tranquilas. Fórmula exclusiva Kromus, pote com 60 cápsulas.",
+  "sobre": [
+   "Uso conforme o rótulo, preferencialmente à noite.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem vive com a cabeça a mil, tem dificuldade para relaxar e quer uma rotina de descanso melhor.",
+  "itens": [
+   "60 cápsulas por pote",
+   "Uso noturno",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "derma-skin",
+  "nome": "DermaSkin Gotas 30 ml",
+  "cat": "Pele, cabelos e unhas",
+  "tipo": "gotas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Beleza de dentro para fora · gotas 30 ml",
+  "desc": "DermaSkin é o suplemento alimentar em gotas da Kromus para cuidar da pele de dentro para fora. Fórmula exclusiva Kromus, frasco de 30 ml com conta-gotas.",
+  "sobre": [
+   "Dilua as gotas em água, conforme a recomendação do rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem quer uma pele com aparência mais bonita e prefere a praticidade das gotas.",
+  "itens": [
+   "Frasco de 30 ml com conta-gotas",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar líquido"
+  ],
+  "unidade": [
+   "frasco",
+   "frascos"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "slug": "herpsdefender",
+  "nome": "HerpsDefender 60 cápsulas",
+  "cat": "Pele, cabelos e unhas",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Cuidado com a pele · 60 cápsulas",
+  "desc": "HerpsDefender é o suplemento alimentar em cápsulas da Kromus para quem quer reforçar o cuidado com a pele e as defesas do corpo nos períodos de mais estresse e sol. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo. Não substitui o tratamento indicado pelo médico.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem nota que a pele \"avisa\" quando a rotina pesa e quer um cuidado diário de dentro para fora.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "kera-hair",
+  "nome": "Kera Hair Multivitamínico A-Z 60 cápsulas",
+  "cat": "Pele, cabelos e unhas",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  },
+  "destaque": "Multivitamínico A-Z · 60 cápsulas",
+  "desc": "Kera Hair é o multivitamínico de A a Z da Kromus para quem quer fios mais bonitos e fortes, cuidando do cabelo de dentro para fora. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem sente os fios mais fracos, vê muitos cabelos na escova e quer reforçar a rotina de cuidados.",
+  "itens": [
+   "Multivitamínico de A a Z",
+   "60 cápsulas de 500 mg",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "nutriderm",
+  "nome": "NutriDerm 60 cápsulas",
+  "cat": "Pele, cabelos e unhas",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Pele bonita · 60 cápsulas",
+  "desc": "NutriDerm é o suplemento alimentar em cápsulas da Kromus para quem quer cuidar da pele com um hábito simples, de dentro para fora. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "mulheres e homens que querem complementar os cuidados com a pele além do skincare.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "venaflux",
+  "nome": "VenaFlux 60 cápsulas",
+  "cat": "Circulação",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Pernas leves · 60 cápsulas",
+  "desc": "VenaFlux é o suplemento alimentar em cápsulas da Kromus para quem quer a sensação de pernas mais leves no fim do dia. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem passa muitas horas em pé ou sentado e termina o dia com as pernas cansadas.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
  }
 ]
