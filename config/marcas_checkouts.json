@@ -109,5 +109,26 @@
   "1": "https://go.rxpay.com.br/checkout/Qk9xdXhxdzNTbXZBR1JrNDdSNUVXbHBBOjc1Nzk=",
   "2": "https://go.rxpay.com.br/checkout/TDkxalR0TUhDR0pnS0lkY1BqTWZhanQ4Ojc1ODA=",
   "3": "https://go.rxpay.com.br/checkout/WGpiYzh0bkQ4YWRrUkZhQUg0bG42VkswOjc1ODE="
+ },
+ "prosta-flan": {
+  "1": "https://go.rxpay.com.br/checkout/cGM3YlVYYWJXakxBc21zWjRCQlBKdGpuOjc1ODI=",
+  "2": "https://go.rxpay.com.br/checkout/cGM3YlVYYWJXakxBc21zWjRCQlBKdGpuOjc1ODg=",
+  "3": "https://go.rxpay.com.br/checkout/UTNVcjZsa3dTd1NjZnJxMFRqamFzOGF2Ojc1ODM=",
+  "4": "https://go.rxpay.com.br/checkout/UTNVcjZsa3dTd1NjZnJxMFRqamFzOGF2Ojc1ODk=",
+  "5": "https://go.rxpay.com.br/checkout/UTNVcjZsa3dTd1NjZnJxMFRqamFzOGF2Ojc1OTA="
+ },
+ "prosta-vigor": {
+  "1": "https://go.rxpay.com.br/checkout/ejFqZVhlQUdMSkNsNVQ3TlRuTU1ib1BvOjc1ODQ=",
+  "2": "https://go.rxpay.com.br/checkout/ejFqZVhlQUdMSkNsNVQ3TlRuTU1ib1BvOjc1OTE=",
+  "3": "https://go.rxpay.com.br/checkout/YnloT2pZQ2RZcU9Yb3lFREZpalhjZW1MOjc1ODU=",
+  "4": "https://go.rxpay.com.br/checkout/YnloT2pZQ2RZcU9Yb3lFREZpalhjZW1MOjc1OTI=",
+  "5": "https://go.rxpay.com.br/checkout/YnloT2pZQ2RZcU9Yb3lFREZpalhjZW1MOjc1OTM="
+ },
+ "prostafort": {
+  "1": "https://go.rxpay.com.br/checkout/bjBtZGx0WXFrcjZwOFU5VnlkUDVTclJrOjc1ODY=",
+  "2": "https://go.rxpay.com.br/checkout/bjBtZGx0WXFrcjZwOFU5VnlkUDVTclJrOjc1OTQ=",
+  "3": "https://go.rxpay.com.br/checkout/YTVFb3dSdDVYNm10dVA2U3kzTzJrczhzOjc1ODc=",
+  "4": "https://go.rxpay.com.br/checkout/YTVFb3dSdDVYNm10dVA2U3kzTzJrczhzOjc1OTU=",
+  "5": "https://go.rxpay.com.br/checkout/YTVFb3dSdDVYNm10dVA2U3kzTzJrczhzOjc1OTY="
  }
 }
