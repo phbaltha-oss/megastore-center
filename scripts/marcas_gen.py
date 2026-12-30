@@ -32,7 +32,7 @@ BRANDS = {
         nome='Kromus Suplementos', curto='Kromus', email='kromussuplementos@outlook.com', social='@kromus_suplementos',
         fonts='family=Barlow+Condensed:ital,wght@0,700;0,800;1,800;1,900&family=Inter:wght@400;500;600;700',
         aviso='Suplemento alimentar. Este produto não é um medicamento e não substitui uma alimentação equilibrada. Consulte a tabela nutricional e o rótulo. Imagens ilustrativas.',
-        cats=['Creatinas', 'Pré-treino', 'Energia', 'Linha Femme', 'Controle de peso', 'Saúde da próstata', 'Articulações', 'Conforto digestivo', 'Equilíbrio da glicose', 'Saúde dos olhos', 'Bem-estar', 'Foco', 'Cabelo e unhas'],
+        cats=['Creatinas', 'Pré-treino', 'Energia', 'Linha Femme', 'Controle de peso', 'Saúde da próstata', 'Articulações', 'Conforto digestivo', 'Equilíbrio da glicose', 'Saúde dos olhos', 'Bem-estar', 'Foco', 'Pele, cabelos e unhas', 'Menopausa', 'Fertilidade', 'Calma e sono', 'Circulação', 'Nervos e mobilidade', 'Audição'],
         nav=['Creatinas', 'Pré-treino', 'Controle de peso', 'Saúde da próstata', 'Bem-estar', 'Foco'],
         produtos=KROMUS, gcat='Health & Beauty > Health Care > Fitness & Nutrition > Vitamins & Supplements', gcat_id='525'),
     'kyan': dict(

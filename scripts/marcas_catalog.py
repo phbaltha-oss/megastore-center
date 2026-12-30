@@ -55,7 +55,7 @@ KROMUS = [
          unidade=('pote', 'potes'), imgs=[84, 86, 85], destaque='60 cápsulas · 500 mg',
          desc='Neuro Active Kromus, suplemento alimentar em cápsulas de 500 mg, pote com 60 cápsulas. Veja a composição completa na tabela nutricional.',
          itens=['60 cápsulas de 500 mg', 'Tabela nutricional na galeria', 'Suplemento alimentar em cápsulas']),
-    dict(slug='kerafios-a-z', nome='KeraFios A-Z 60 cápsulas', cat='Cabelo e unhas', tipo='capsulas',
+    dict(slug='kerafios-a-z', nome='KeraFios A-Z 60 cápsulas', cat='Pele, cabelos e unhas', tipo='capsulas',
          unidade=('pote', 'potes'), imgs=[87, 88, 89], destaque='Multivitamínico A-Z + minerais',
          desc='KeraFios A-Z Kromus, multivitamínico A-Z com minerais em cápsulas, pote com 60 cápsulas.',
          itens=['Multivitamínico A-Z + minerais', '60 cápsulas por pote', 'Suplemento alimentar em cápsulas']),
