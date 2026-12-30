@@ -507,5 +507,668 @@
    "pote",
    "potes"
   ]
+ },
+ {
+  "slug": "100-caimbra",
+  "nome": "100 Câimbra Multivitamínico A-Z 60 cápsulas",
+  "cat": "Articulações",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 4,
+   "3": 5,
+   "4": 6,
+   "5": 7
+  },
+  "destaque": "Multivitamínico A-Z · 60 cápsulas de 500 mg",
+  "desc": "100 Câimbra é o multivitamínico de A a Z da Kromus pensado para quem tem uma rotina ativa e quer cuidar da musculatura no dia a dia. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Modo de uso: 2 cápsulas ao dia, conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem treina, caminha ou passa muitas horas em pé e quer complementar a alimentação com vitaminas e minerais.",
+  "itens": [
+   "Multivitamínico de A a Z",
+   "60 cápsulas de 500 mg",
+   "2 cápsulas ao dia",
+   "Fórmula exclusiva Kromus"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "100dor",
+  "nome": "100Dor 60 cápsulas",
+  "cat": "Articulações",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Linha articulações · 60 cápsulas",
+  "desc": "100Dor é o suplemento alimentar em cápsulas da linha Articulações Kromus, para quem quer incluir o cuidado com as articulações e a mobilidade na rotina. Fórmula exclusiva Kromus, 60 cápsulas.",
+  "sobre": [
+   "Uso diário conforme a recomendação do rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "adultos que querem manter a mobilidade e cuidar das articulações como parte de uma vida ativa.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "artiflan",
+  "nome": "Artiflan 60 cápsulas",
+  "cat": "Articulações",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Flexibilidade e mobilidade · 60 cápsulas",
+  "desc": "Artiflan faz parte da linha Articulações Kromus: um suplemento alimentar em cápsulas para quem valoriza flexibilidade e mobilidade no dia a dia. Fórmula exclusiva Kromus, pote com 60 cápsulas.",
+  "sobre": [
+   "Siga a recomendação diária do rótulo, de preferência no mesmo horário.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem quer continuar se movimentando com disposição e cuidar das articulações de forma preventiva.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário conforme o rótulo",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "artrocelular",
+  "nome": "ArtroCelular Fonte de Colágeno 60 cápsulas",
+  "cat": "Articulações",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Fonte de colágeno · 60 cápsulas",
+  "desc": "ArtroCelular é o suplemento alimentar em cápsulas da Kromus, fonte de colágeno, para a rotina de cuidados com as articulações. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "adultos a partir dos 40 anos que querem incluir colágeno na rotina e manter as articulações em movimento.",
+  "itens": [
+   "Fonte de colágeno",
+   "60 cápsulas de 500 mg",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "blue-collagen",
+  "nome": "Blue Collagen 60 cápsulas",
+  "cat": "Articulações",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Colágeno · 60 cápsulas",
+  "desc": "Blue Collagen é o suplemento alimentar em cápsulas da linha Articulações Kromus, com colágeno, para quem quer cuidar das articulações e da mobilidade. Fórmula exclusiva Kromus, 60 cápsulas.",
+  "sobre": [
+   "Consumir conforme a recomendação do rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem pratica atividade física ou sente que precisa dar mais atenção às articulações no dia a dia.",
+  "itens": [
+   "Com colágeno",
+   "60 cápsulas de 500 mg",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "cartilaggen",
+  "nome": "Cartilaggen Gotas 30 ml",
+  "cat": "Articulações",
+  "tipo": "gotas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Em gotas · frasco de 30 ml",
+  "desc": "Cartilaggen é o suplemento alimentar em gotas da linha Articulações Kromus, prático para quem prefere não tomar cápsulas. Fórmula exclusiva Kromus, frasco de 30 ml com conta-gotas.",
+  "sobre": [
+   "Dilua as gotas em água, conforme a recomendação do rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem quer cuidar das articulações com um hábito simples e rápido, sem cápsulas.",
+  "itens": [
+   "Frasco de 30 ml com conta-gotas",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar líquido"
+  ],
+  "unidade": [
+   "frasco",
+   "frascos"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "slug": "curcuartic",
+  "nome": "CurcuArtic 60 cápsulas",
+  "cat": "Articulações",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Com cúrcuma · 60 cápsulas",
+  "desc": "CurcuArtic é o suplemento alimentar em cápsulas da Kromus inspirado na cúrcuma, para a rotina de quem cuida das articulações. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "adultos com rotina ativa que querem um cuidado extra com as articulações.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "curcuartic-gotas",
+  "nome": "CurcuArtic Gotas 30 ml",
+  "cat": "Articulações",
+  "tipo": "gotas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Em gotas · frasco de 30 ml",
+  "desc": "CurcuArtic Gotas é a versão líquida do CurcuArtic Kromus, em frasco de 30 ml com conta-gotas, para quem prefere a praticidade das gotas. Fórmula exclusiva Kromus.",
+  "sobre": [
+   "Dilua em água conforme a recomendação do rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem prefere gotas a cápsulas e quer cuidar das articulações no dia a dia.",
+  "itens": [
+   "Frasco de 30 ml com conta-gotas",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar líquido"
+  ],
+  "unidade": [
+   "frasco",
+   "frascos"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "slug": "dorzin",
+  "nome": "Dorzin 60 cápsulas",
+  "cat": "Articulações",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Para quem não para · 60 cápsulas",
+  "desc": "Dorzin é o suplemento alimentar em cápsulas da linha Articulações Kromus, criado para acompanhar quem não abre mão de uma vida ativa. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Siga a recomendação diária indicada no rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem corre, caminha, pedala ou trabalha em pé e quer cuidar das articulações.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "osteoactiv",
+  "nome": "OsteoActiv Gotas 30 ml",
+  "cat": "Articulações",
+  "tipo": "gotas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Ossos e articulações · gotas 30 ml",
+  "desc": "OsteoActiv é o suplemento alimentar em gotas da Kromus para a rotina de cuidados com ossos e articulações. Fórmula exclusiva Kromus, frasco de 30 ml com conta-gotas.",
+  "sobre": [
+   "Use conforme a recomendação do rótulo, diluído em água.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "adultos e idosos que querem manter a rotina de cuidados com ossos e articulações de forma prática.",
+  "itens": [
+   "Frasco de 30 ml com conta-gotas",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar líquido"
+  ],
+  "unidade": [
+   "frasco",
+   "frascos"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "slug": "total-aliv",
+  "nome": "Total Aliv 60 cápsulas",
+  "cat": "Articulações",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 4,
+   "3": 5,
+   "4": 6,
+   "5": 7
+  },
+  "destaque": "Bem-estar das articulações · 60 cápsulas",
+  "desc": "Total Aliv é o suplemento alimentar em cápsulas da Kromus para quem quer bem-estar e liberdade de movimento no dia a dia. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem quer manter a rotina de movimento com mais conforto e cuidar das articulações.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "const-plus",
+  "nome": "Const Plus 60 cápsulas",
+  "cat": "Conforto digestivo",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 2,
+   "3": 3,
+   "4": 4,
+   "5": 5
+  },
+  "destaque": "Intestino em dia · 60 cápsulas",
+  "desc": "Const Plus é o suplemento alimentar em cápsulas da Kromus para quem quer o intestino funcionando em harmonia com a rotina. Fórmula exclusiva Kromus, pote com 60 cápsulas.",
+  "sobre": [
+   "Uso diário conforme o rótulo, com boa ingestão de água ao longo do dia.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem sente que o intestino não acompanha o ritmo do dia a dia e quer um cuidado diário.",
+  "itens": [
+   "60 cápsulas por pote",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "gastroaliv",
+  "nome": "GastroAliv 60 cápsulas",
+  "cat": "Conforto digestivo",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Conforto digestivo · 60 cápsulas",
+  "desc": "GastroAliv é o suplemento alimentar em cápsulas da linha Conforto Digestivo Kromus, para quem busca mais leveza depois das refeições. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme a recomendação do rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem quer mais conforto no estômago no dia a dia, junto com uma alimentação equilibrada.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "intest-lax",
+  "nome": "Intest Lax Pó 150 g",
+  "cat": "Conforto digestivo",
+  "tipo": "soluvel",
+  "kits": {
+   "2": 3,
+   "3": 4
+  },
+  "destaque": "Fórmula natural para o intestino · 150 g",
+  "desc": "Intest Lax é o suplemento em pó da Kromus com fórmula natural para o intestino, em pote de 150 g com 30 doses. Fórmula exclusiva Kromus.",
+  "sobre": [
+   "Misture uma dose em água ou suco, conforme o rótulo, e mantenha boa hidratação.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem quer regularidade intestinal com um hábito diário simples.",
+  "itens": [
+   "Pó em pote de 150 g",
+   "30 doses",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "glico-plus",
+  "nome": "Glico Plus Gotas 30 ml",
+  "cat": "Equilíbrio da glicose",
+  "tipo": "gotas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Em gotas · frasco de 30 ml",
+  "desc": "Glico Plus é o suplemento alimentar em gotas da Kromus para quem cuida do equilíbrio da glicose como parte da rotina de saúde. Fórmula exclusiva Kromus, frasco de 30 ml.",
+  "sobre": [
+   "Use conforme o rótulo. Não substitui medicamentos nem orientação médica.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "adultos que acompanham a glicose e querem complementar os cuidados com alimentação e hábitos saudáveis.",
+  "itens": [
+   "Frasco de 30 ml com conta-gotas",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar líquido"
+  ],
+  "unidade": [
+   "frasco",
+   "frascos"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "slug": "glico-pure",
+  "nome": "Glico Pure 60 cápsulas",
+  "cat": "Equilíbrio da glicose",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Rotina equilibrada · 60 cápsulas",
+  "desc": "Glico Pure é o suplemento alimentar em cápsulas da linha Equilíbrio da Glicose Kromus, para quem cuida da alimentação e dos níveis de açúcar no dia a dia. Fórmula exclusiva Kromus, 60 cápsulas.",
+  "sobre": [
+   "Uso diário conforme o rótulo. Não substitui medicamentos nem orientação médica.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem está atento ao consumo de açúcar e quer reforçar a rotina de cuidados com a saúde.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "vision-prime",
+  "nome": "Vision Prime 60 cápsulas",
+  "cat": "Saúde dos olhos",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Saúde dos olhos · 60 cápsulas",
+  "desc": "Vision Prime é o suplemento alimentar em cápsulas da Kromus para quem passa o dia em frente às telas e quer cuidar da saúde dos olhos. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo. Mantenha as consultas com o oftalmologista em dia.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem usa muito computador e celular e quer incluir um cuidado com os olhos na rotina.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "visionmax",
+  "nome": "VisionMax Gotas 30 ml",
+  "cat": "Saúde dos olhos",
+  "tipo": "gotas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Em gotas · frasco de 30 ml",
+  "desc": "VisionMax é o suplemento alimentar em gotas da linha Saúde dos Olhos Kromus, em frasco de 30 ml com conta-gotas. Fórmula exclusiva Kromus, prática para o dia a dia.",
+  "sobre": [
+   "Dilua as gotas em água, conforme o rótulo. Mantenha as consultas com o oftalmologista em dia.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "adultos que querem cuidar da visão com um hábito diário simples.",
+  "itens": [
+   "Frasco de 30 ml com conta-gotas",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar líquido"
+  ],
+  "unidade": [
+   "frasco",
+   "frascos"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
  }
 ]

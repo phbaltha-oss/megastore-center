@@ -220,5 +220,129 @@
   "1": "https://go.rxpay.com.br/checkout/dnBJSzZJOVhVVVF0TERaZEROaVJwV3RzOjc2MjM=",
   "3": "https://go.rxpay.com.br/checkout/eGZvelBWRFk1U0RLZEN3OFQzOGczYmpMOjc2MjQ=",
   "2": "https://go.rxpay.com.br/checkout/dnBJSzZJOVhVVVF0TERaZEROaVJwV3RzOjc2NTg="
+ },
+ "100-caimbra": {
+  "1": "https://go.rxpay.com.br/checkout/bDFyaXBIZm11OFA0eEFOVzBQYUZha3VKOjc2NTk=",
+  "3": "https://go.rxpay.com.br/checkout/RmtLRFZPMGtLbG9ydWZNajdtU3gyWjA0Ojc2NjA=",
+  "2": "https://go.rxpay.com.br/checkout/bDFyaXBIZm11OFA0eEFOVzBQYUZha3VKOjc2OTU=",
+  "4": "https://go.rxpay.com.br/checkout/RmtLRFZPMGtLbG9ydWZNajdtU3gyWjA0Ojc2OTY=",
+  "5": "https://go.rxpay.com.br/checkout/RmtLRFZPMGtLbG9ydWZNajdtU3gyWjA0Ojc2OTc="
+ },
+ "100dor": {
+  "1": "https://go.rxpay.com.br/checkout/dHBLWmdmYmVvNGlPVnBHUjNkalBaNk5HOjc2NjE=",
+  "3": "https://go.rxpay.com.br/checkout/SlBwWmYybjJZSXZuRDFZWnRjUWowelFUOjc2NjI=",
+  "2": "https://go.rxpay.com.br/checkout/dHBLWmdmYmVvNGlPVnBHUjNkalBaNk5HOjc2OTg=",
+  "4": "https://go.rxpay.com.br/checkout/SlBwWmYybjJZSXZuRDFZWnRjUWowelFUOjc2OTk=",
+  "5": "https://go.rxpay.com.br/checkout/SlBwWmYybjJZSXZuRDFZWnRjUWowelFUOjc3MDA="
+ },
+ "artiflan": {
+  "1": "https://go.rxpay.com.br/checkout/THdUVUQ1WllnVHRXdGhSWUc0OVBqRkxKOjc2NjM=",
+  "3": "https://go.rxpay.com.br/checkout/eTM0ZG1Pa2hkN1JHU2Y5TE10eFRYdDhIOjc2NjQ=",
+  "2": "https://go.rxpay.com.br/checkout/THdUVUQ1WllnVHRXdGhSWUc0OVBqRkxKOjc3MDE=",
+  "4": "https://go.rxpay.com.br/checkout/eTM0ZG1Pa2hkN1JHU2Y5TE10eFRYdDhIOjc3MDI=",
+  "5": "https://go.rxpay.com.br/checkout/eTM0ZG1Pa2hkN1JHU2Y5TE10eFRYdDhIOjc3MDM="
+ },
+ "artrocelular": {
+  "1": "https://go.rxpay.com.br/checkout/ZVpyMThrZXVYbnZjUXY0ZmJKdDhhajhHOjc2NjU=",
+  "3": "https://go.rxpay.com.br/checkout/eENJelI1T2RadHk1SnB3dk5hOXBtY0xHOjc2NjY=",
+  "2": "https://go.rxpay.com.br/checkout/ZVpyMThrZXVYbnZjUXY0ZmJKdDhhajhHOjc3MDQ=",
+  "4": "https://go.rxpay.com.br/checkout/eENJelI1T2RadHk1SnB3dk5hOXBtY0xHOjc3MDU=",
+  "5": "https://go.rxpay.com.br/checkout/eENJelI1T2RadHk1SnB3dk5hOXBtY0xHOjc3MDY="
+ },
+ "blue-collagen": {
+  "1": "https://go.rxpay.com.br/checkout/OEhrVUs0eVJEZDFMWWY2ZUxUN01ZTlVGOjc2Njc=",
+  "3": "https://go.rxpay.com.br/checkout/cXZhbWhDY0pVUktxc3gyZGVTMDNQUkw4Ojc2Njg=",
+  "2": "https://go.rxpay.com.br/checkout/OEhrVUs0eVJEZDFMWWY2ZUxUN01ZTlVGOjc3MDc=",
+  "4": "https://go.rxpay.com.br/checkout/cXZhbWhDY0pVUktxc3gyZGVTMDNQUkw4Ojc3MDg=",
+  "5": "https://go.rxpay.com.br/checkout/cXZhbWhDY0pVUktxc3gyZGVTMDNQUkw4Ojc3MDk="
+ },
+ "cartilaggen": {
+  "1": "https://go.rxpay.com.br/checkout/WGVQM25JZ0V2aWV0R1hkSWxxd1V0dFViOjc2Njk=",
+  "3": "https://go.rxpay.com.br/checkout/OURjcUs1MUxrZGFqajZUNkRjNGoxc0gxOjc2NzA=",
+  "2": "https://go.rxpay.com.br/checkout/WGVQM25JZ0V2aWV0R1hkSWxxd1V0dFViOjc3MTA=",
+  "4": "https://go.rxpay.com.br/checkout/OURjcUs1MUxrZGFqajZUNkRjNGoxc0gxOjc3MTE=",
+  "5": "https://go.rxpay.com.br/checkout/OURjcUs1MUxrZGFqajZUNkRjNGoxc0gxOjc3MTI="
+ },
+ "curcuartic": {
+  "1": "https://go.rxpay.com.br/checkout/eVJacFVmdWkwWDc3Yk1mMHBPa213ZmVMOjc2NzE=",
+  "3": "https://go.rxpay.com.br/checkout/NGZBT2dRV21ualNwQ3piY0lUNkxzbWNrOjc2NzI=",
+  "2": "https://go.rxpay.com.br/checkout/eVJacFVmdWkwWDc3Yk1mMHBPa213ZmVMOjc3MTM=",
+  "4": "https://go.rxpay.com.br/checkout/NGZBT2dRV21ualNwQ3piY0lUNkxzbWNrOjc3MTQ=",
+  "5": "https://go.rxpay.com.br/checkout/NGZBT2dRV21ualNwQ3piY0lUNkxzbWNrOjc3MTU="
+ },
+ "curcuartic-gotas": {
+  "1": "https://go.rxpay.com.br/checkout/SjNYNklHZ0Q5TjFLZUZsS1ZPczZVVjl4Ojc2NzM=",
+  "3": "https://go.rxpay.com.br/checkout/UjJHRExLR1JXSWRxd1h3RjAyZ2J1OVhNOjc2NzQ=",
+  "2": "https://go.rxpay.com.br/checkout/SjNYNklHZ0Q5TjFLZUZsS1ZPczZVVjl4Ojc3MTY=",
+  "4": "https://go.rxpay.com.br/checkout/UjJHRExLR1JXSWRxd1h3RjAyZ2J1OVhNOjc3MTc=",
+  "5": "https://go.rxpay.com.br/checkout/UjJHRExLR1JXSWRxd1h3RjAyZ2J1OVhNOjc3MTg="
+ },
+ "dorzin": {
+  "1": "https://go.rxpay.com.br/checkout/T0ppSWZRSkFkbmNMS1NISW9mUWNvSWowOjc2NzU=",
+  "3": "https://go.rxpay.com.br/checkout/Z2FCYURKVmpuR3hJTldRSEtITlByUzlZOjc2NzY=",
+  "2": "https://go.rxpay.com.br/checkout/T0ppSWZRSkFkbmNMS1NISW9mUWNvSWowOjc3MTk=",
+  "4": "https://go.rxpay.com.br/checkout/Z2FCYURKVmpuR3hJTldRSEtITlByUzlZOjc3MjA=",
+  "5": "https://go.rxpay.com.br/checkout/Z2FCYURKVmpuR3hJTldRSEtITlByUzlZOjc3MjE="
+ },
+ "osteoactiv": {
+  "1": "https://go.rxpay.com.br/checkout/Y1VEc2doWGVqMmxha0hXODk4MENDMlRoOjc2Nzc=",
+  "3": "https://go.rxpay.com.br/checkout/dEdTczhZVEViQVRCMnlZMER1NjVXRXh4Ojc2Nzg=",
+  "2": "https://go.rxpay.com.br/checkout/Y1VEc2doWGVqMmxha0hXODk4MENDMlRoOjc3MjI=",
+  "4": "https://go.rxpay.com.br/checkout/dEdTczhZVEViQVRCMnlZMER1NjVXRXh4Ojc3MjM=",
+  "5": "https://go.rxpay.com.br/checkout/dEdTczhZVEViQVRCMnlZMER1NjVXRXh4Ojc3MjQ="
+ },
+ "total-aliv": {
+  "1": "https://go.rxpay.com.br/checkout/bHc2VUtNekVEZEZueUJJVlFJRU9heHY5Ojc2Nzk=",
+  "3": "https://go.rxpay.com.br/checkout/cEVDeTR3YXVQSk9QRkZBeHZwMUF5bWFjOjc2ODA=",
+  "2": "https://go.rxpay.com.br/checkout/bHc2VUtNekVEZEZueUJJVlFJRU9heHY5Ojc3MjU=",
+  "4": "https://go.rxpay.com.br/checkout/cEVDeTR3YXVQSk9QRkZBeHZwMUF5bWFjOjc3MjY=",
+  "5": "https://go.rxpay.com.br/checkout/cEVDeTR3YXVQSk9QRkZBeHZwMUF5bWFjOjc3Mjc="
+ },
+ "const-plus": {
+  "1": "https://go.rxpay.com.br/checkout/OFRwa0N0VkJRcmpnMHBTY09mSlNjM1NaOjc2ODE=",
+  "3": "https://go.rxpay.com.br/checkout/M0UyM1R1VXUxQkV3NklNaFFCZXNXT0I1Ojc2ODI=",
+  "2": "https://go.rxpay.com.br/checkout/OFRwa0N0VkJRcmpnMHBTY09mSlNjM1NaOjc3Mjg=",
+  "4": "https://go.rxpay.com.br/checkout/M0UyM1R1VXUxQkV3NklNaFFCZXNXT0I1Ojc3Mjk=",
+  "5": "https://go.rxpay.com.br/checkout/M0UyM1R1VXUxQkV3NklNaFFCZXNXT0I1Ojc3MzA="
+ },
+ "gastroaliv": {
+  "1": "https://go.rxpay.com.br/checkout/MlhoYXA0RWcxVFdkanZaUkVqY1dVbmZ0Ojc2ODM=",
+  "3": "https://go.rxpay.com.br/checkout/TzRTYkZOcG9WN2NuUDJnbGZXaXF0eWRYOjc2ODQ=",
+  "2": "https://go.rxpay.com.br/checkout/MlhoYXA0RWcxVFdkanZaUkVqY1dVbmZ0Ojc3MzE=",
+  "4": "https://go.rxpay.com.br/checkout/TzRTYkZOcG9WN2NuUDJnbGZXaXF0eWRYOjc3MzI=",
+  "5": "https://go.rxpay.com.br/checkout/TzRTYkZOcG9WN2NuUDJnbGZXaXF0eWRYOjc3MzM="
+ },
+ "intest-lax": {
+  "1": "https://go.rxpay.com.br/checkout/ZEJ5OVhCQmh4YTdDTTY3NmZ4TnhhcTJvOjc2ODU=",
+  "3": "https://go.rxpay.com.br/checkout/MjR3dkdQVkpYUk9XZjRXeDIxckVKTkE1Ojc2ODY=",
+  "2": "https://go.rxpay.com.br/checkout/ZEJ5OVhCQmh4YTdDTTY3NmZ4TnhhcTJvOjc3MzQ="
+ },
+ "glico-plus": {
+  "1": "https://go.rxpay.com.br/checkout/dWo3Q1NOelVpNHZRT2MzbDFUQnNSempWOjc2ODc=",
+  "3": "https://go.rxpay.com.br/checkout/RFVtS3VJVEVXOGJUNWxxMFJLQUlZZVFVOjc2ODg=",
+  "2": "https://go.rxpay.com.br/checkout/dWo3Q1NOelVpNHZRT2MzbDFUQnNSempWOjc3MzU=",
+  "4": "https://go.rxpay.com.br/checkout/RFVtS3VJVEVXOGJUNWxxMFJLQUlZZVFVOjc3MzY=",
+  "5": "https://go.rxpay.com.br/checkout/RFVtS3VJVEVXOGJUNWxxMFJLQUlZZVFVOjc3Mzc="
+ },
+ "glico-pure": {
+  "1": "https://go.rxpay.com.br/checkout/Y3k4bWVPeTlvVllwNk95UVNpcGFhQnpUOjc2ODk=",
+  "3": "https://go.rxpay.com.br/checkout/QXo1MnpzU2t6aUZqbmU3OTdvekV5bkZLOjc2OTA=",
+  "2": "https://go.rxpay.com.br/checkout/Y3k4bWVPeTlvVllwNk95UVNpcGFhQnpUOjc3Mzg=",
+  "4": "https://go.rxpay.com.br/checkout/QXo1MnpzU2t6aUZqbmU3OTdvekV5bkZLOjc3Mzk=",
+  "5": "https://go.rxpay.com.br/checkout/QXo1MnpzU2t6aUZqbmU3OTdvekV5bkZLOjc3NDA="
+ },
+ "vision-prime": {
+  "1": "https://go.rxpay.com.br/checkout/Ump1a0IzRmpQbGhPdHM3R1k3V0ROdVJKOjc2OTE=",
+  "3": "https://go.rxpay.com.br/checkout/emVlaFQ2WndRbGZKY1pDZmk0RUR6bFhJOjc2OTI=",
+  "2": "https://go.rxpay.com.br/checkout/Ump1a0IzRmpQbGhPdHM3R1k3V0ROdVJKOjc3NDE=",
+  "4": "https://go.rxpay.com.br/checkout/emVlaFQ2WndRbGZKY1pDZmk0RUR6bFhJOjc3NDI=",
+  "5": "https://go.rxpay.com.br/checkout/emVlaFQ2WndRbGZKY1pDZmk0RUR6bFhJOjc3NDM="
+ },
+ "visionmax": {
+  "1": "https://go.rxpay.com.br/checkout/TFBrSW40RW5FQjZhSmdnNjFzQlFnYUVWOjc2OTM=",
+  "3": "https://go.rxpay.com.br/checkout/cjR0cWlBcXhuOTlyd3A2OXdPSmhjaHRuOjc2OTQ=",
+  "2": "https://go.rxpay.com.br/checkout/TFBrSW40RW5FQjZhSmdnNjFzQlFnYUVWOjc3NDQ=",
+  "4": "https://go.rxpay.com.br/checkout/cjR0cWlBcXhuOTlyd3A2OXdPSmhjaHRuOjc3NDU=",
+  "5": "https://go.rxpay.com.br/checkout/cjR0cWlBcXhuOTlyd3A2OXdPSmhjaHRuOjc3NDY="
  }
 }
