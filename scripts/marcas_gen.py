@@ -32,7 +32,8 @@ BRANDS = {
         nome='Kromus Suplementos', curto='Kromus', email='kromussuplementos@outlook.com', social='@kromus_suplementos',
         fonts='family=Barlow+Condensed:ital,wght@0,700;0,800;1,800;1,900&family=Inter:wght@400;500;600;700',
         aviso='Suplemento alimentar. Este produto não é um medicamento e não substitui uma alimentação equilibrada. Consulte a tabela nutricional e o rótulo. Imagens ilustrativas.',
-        cats=['Creatinas', 'Pré-treino', 'Energia', 'Linha Femme', 'Bem-estar', 'Foco', 'Cabelo e unhas'],
+        cats=['Creatinas', 'Pré-treino', 'Energia', 'Linha Femme', 'Saúde da próstata', 'Bem-estar', 'Foco', 'Cabelo e unhas'],
+        nav=['Creatinas', 'Pré-treino', 'Energia', 'Linha Femme', 'Saúde da próstata', 'Bem-estar', 'Foco'],
         produtos=KROMUS, gcat='Health & Beauty > Health Care > Fitness & Nutrition > Vitamins & Supplements', gcat_id='525'),
     'kyan': dict(
         nome='Kyan Cosmetic Technology', curto='Kyan', email='atendimento.phnegociosdigitais@gmail.com', social='@kyancosmetictechnology',
@@ -225,7 +226,7 @@ def header(b):
     B = BRANDS[b]
     bar = 'FRETE GRÁTIS nas compras a partir de R$ 200 · Abaixo disso, frete calculado no checkout · Pix, boleto ou cartão em até 12x'
     if b == 'kromus':
-        nav = ''.join(f'<a href="/kromus/#{slug(c)}">{E(c)}</a>' for c in B['cats'])
+        nav = ''.join(f'<a href="/kromus/#{slug(c)}">{E(c)}</a>' for c in B.get('nav', B['cats'])[:7])
         return f'''<div class="bar">{bar}</div>
 <header class="hdr"><div class="wrap">
 <a class="logo" href="/kromus/" aria-label="Kromus Suplementos — início"><img src="/kromus/img/logo.webp" alt="Kromus Suplementos" width="126" height="52"></a>
@@ -288,6 +289,11 @@ def home_kromus():
     def C(s): return P[s]
     catimg = {'Creatinas': 'creatina-monohidratada-250g-black', 'Pré-treino': 'energy-power-150g', 'Energia': 'bravix-drink-150g', 'Linha Femme': 'creatine-femme-150g',
               'Bem-estar': 'magnesio-trio-pro', 'Foco': 'neuro-active', 'Cabelo e unhas': 'kerafios-a-z'}
+    for c in BRANDS[b]['cats']:
+        if c not in catimg:
+            ps = [p for p in KROMUS if p['cat'] == c]
+            if ps: catimg[c] = ps[0]['slug']
+    catimg = {c: catimg[c] for c in BRANDS[b]['cats'] if c in catimg}
     cats = ''.join(f'<a class="cat" href="#{slug(c)}"><span><img src="{img(b,C(s))}" alt="" loading="lazy"></span>{E(c)}</a>' for c, s in catimg.items())
     top = ['creatina-monohidratada-250g-black', 'creatina-red-300g', 'super-treino-150g', 'creatine-femme-150g']
     tops = ''.join(card(b, C(s), i + 1) for i, s in enumerate(top))
@@ -424,7 +430,7 @@ document.body.classList.add('has-mbar')})();</script>'''
 <p class="ship" id="shipmsg">Frete calculado no checkout pelo seu CEP. <b>Frete grátis a partir de R$ 200</b>.</p>
 {buy}
 <p class="note" style="margin:0">Pix, boleto ou cartão em até 12x · Garantia de 7 dias · Compra segura RXPAY</p>
-<div><h2 style="font-family:var(--hd);font-size:22px;margin:12px 0 8px">Sobre o produto</h2><p style="margin:0 0 10px">{E(p['desc'])}</p><ul class="ul">{itens}</ul></div>
+<div><h2 style="font-family:var(--hd);font-size:22px;margin:12px 0 8px">Sobre o produto</h2><p style="margin:0 0 10px">{E(p['desc'])}</p>{''.join(f'<p style="margin:0 0 10px">{E(t)}</p>' for t in p.get('sobre', []))}{('<p style="margin:0 0 10px"><b>Para quem é:</b> ' + E(p['para']) + '</p>') if p.get('para') else ''}<ul class="ul">{itens}</ul></div>
 <div class="faq">{faqh}</div>
 <p class="note">{B['aviso']}</p>
 </div></div>

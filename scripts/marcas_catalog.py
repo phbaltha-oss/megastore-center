@@ -61,6 +61,27 @@ KROMUS = [
          itens=['Multivitamínico A-Z + minerais', '60 cápsulas por pote', 'Suplemento alimentar em cápsulas']),
 ]
 
+KROMUS += [
+    dict(slug='prosta-flan', nome='Prosta Flan 60 cápsulas', cat='Saúde da próstata', tipo='capsulas',
+         unidade=('pote', 'potes'), imgs=[1, 2, 3, 4, 5, 6, 7], destaque='Saúde masculina · 60 cápsulas',
+         desc='Prosta Flan é um suplemento alimentar em cápsulas da linha Saúde da Próstata Kromus, pensado para o homem que quer incluir o cuidado com a próstata e com o bem-estar urinário na rotina diária. Fórmula exclusiva Kromus, em pote com 60 cápsulas de 500 mg.',
+         sobre=['Uso simples: 2 cápsulas ao dia, conforme a orientação do rótulo. Um pote acompanha cerca de um mês de uso.', 'Suplemento alimentar não substitui o acompanhamento médico. Manter os exames de rotina da próstata em dia é parte importante do cuidado com a saúde masculina.'],
+         para='homens a partir dos 40 anos que querem cuidar da saúde masculina de forma preventiva, junto com alimentação equilibrada e acompanhamento médico.',
+         itens=['60 cápsulas de 500 mg', '2 cápsulas ao dia', 'Fórmula exclusiva Kromus', 'Suplemento alimentar em cápsulas']),
+    dict(slug='prosta-vigor', nome='Prosta Vigor 60 cápsulas', cat='Saúde da próstata', tipo='capsulas',
+         unidade=('pote', 'potes'), imgs=[1, 2, 3, 4, 5, 6, 7], destaque='Cuidado diário da próstata · 60 cápsulas',
+         desc='Prosta Vigor faz parte da linha Saúde da Próstata Kromus: um suplemento alimentar em cápsulas para quem trata a saúde da próstata e o conforto urinário como prioridade no dia a dia. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg por pote.',
+         sobre=['Basta tomar 2 cápsulas ao dia, conforme o rótulo, de preferência sempre no mesmo horário para criar o hábito.', 'Suplemento alimentar não substitui o acompanhamento médico. Converse com o seu médico sobre os exames de rotina.'],
+         para='o homem maduro que quer manter a rotina de cuidados com a próstata, com praticidade e regularidade.',
+         itens=['60 cápsulas de 500 mg', 'Uso diário: 2 cápsulas', 'Fórmula exclusiva Kromus', 'Suplemento alimentar em cápsulas']),
+    dict(slug='prostafort', nome='Prostafort 60 cápsulas', cat='Saúde da próstata', tipo='capsulas',
+         unidade=('pote', 'potes'), imgs=[1, 2, 3, 4, 5, 6, 7], destaque='Linha saúde da próstata · 60 cápsulas',
+         desc='Prostafort é o suplemento alimentar da linha Saúde da Próstata Kromus para quem quer dar atenção especial à próstata e ao bem-estar urinário, com um hábito simples de todo dia. Fórmula exclusiva Kromus, em pote com 60 cápsulas de 500 mg.',
+         sobre=['Modo de uso: 2 cápsulas ao dia, conforme a recomendação do rótulo. Fabricado e envasado pela Kromus.', 'Suplemento alimentar não substitui o acompanhamento médico. Consulte o seu médico regularmente.'],
+         para='homens que valorizam a prevenção e querem incluir um cuidado a mais com a saúde masculina na rotina.',
+         itens=['60 cápsulas de 500 mg', '2 cápsulas ao dia', 'Fórmula exclusiva Kromus', 'Suplemento alimentar em cápsulas']),
+]
+
 KYAN = [
     dict(slug='serum-repair-ghk-cu', nome='Sérum Repair GHK-Cu 30 ml', cat='Rosto', tipo='serum', unidade=('frasco', 'frascos'),
          imgs=[29, 26, 27, 28, 24], destaque='Tripeptídeo de cobre · PDRN · exossomos',
