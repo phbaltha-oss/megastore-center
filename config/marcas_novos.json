@@ -1648,5 +1648,241 @@
    "pote",
    "potes"
   ]
+ },
+ {
+  "slug": "burn-skull",
+  "nome": "Burn Skull Pré-Workout 150 g",
+  "cat": "Pré-treino",
+  "tipo": "soluvel",
+  "kits": {
+   "2": 3,
+   "3": 4
+  },
+  "destaque": "Pré-workout · rápida absorção",
+  "desc": "Burn Skull é o pré-workout em pó da Kromus para quem quer chegar no treino com energia e foco. Pote de 150 g, rápida absorção. Fórmula exclusiva Kromus.",
+  "sobre": [
+   "Dissolva uma porção em água 20 a 30 minutos antes do treino, conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Contém cafeína ou estimulantes: não recomendado para gestantes, lactantes, crianças e pessoas sensíveis à cafeína. Não exceda a dose do rótulo."
+  ],
+  "para": "quem treina pesado, muitas vezes depois de um dia cansativo, e quer mais disposição para render.",
+  "itens": [
+   "Pré-workout em pó",
+   "Pote de 150 g",
+   "Rápida absorção",
+   "Fórmula exclusiva Kromus"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "volcano-boost",
+  "nome": "Volcano Boost Pré-Workout 150 g",
+  "cat": "Pré-treino",
+  "tipo": "soluvel",
+  "kits": {
+   "2": 3,
+   "3": 4
+  },
+  "destaque": "Performance e disposição · 150 g",
+  "desc": "Volcano Boost é o suplemento em pó solúvel da Kromus para dar aquele gás no treino, com foco em performance e disposição. Pote de 150 g. Fórmula exclusiva Kromus.",
+  "sobre": [
+   "Misture uma porção em água e consuma cerca de 30 minutos antes do treino, conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Contém cafeína ou estimulantes: não recomendado para gestantes, lactantes, crianças e pessoas sensíveis à cafeína. Não exceda a dose do rótulo."
+  ],
+  "para": "quem quer treinos mais intensos e sente falta de energia na hora de começar.",
+  "itens": [
+   "Pó solúvel",
+   "Pote de 150 g",
+   "Uso pré-treino",
+   "Fórmula exclusiva Kromus"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "maxdrol",
+  "nome": "Maxdrol Pré-Workout 60 cápsulas",
+  "cat": "Pré-treino",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 4,
+   "3": 5,
+   "4": 6,
+   "5": 7
+  },
+  "destaque": "Aminos e minerais · 60 cápsulas",
+  "desc": "Maxdrol é o pré-workout em cápsulas da Kromus, com aminoácidos e minerais, para quem prefere a praticidade de não preparar bebida antes do treino. Fórmula exclusiva Kromus, 60 cápsulas.",
+  "sobre": [
+   "Consuma as cápsulas antes do treino, conforme a recomendação do rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Contém cafeína ou estimulantes: não recomendado para gestantes, lactantes, crianças e pessoas sensíveis à cafeína. Não exceda a dose do rótulo."
+  ],
+  "para": "quem treina com frequência e quer energia e foco sem precisar de shaker.",
+  "itens": [
+   "Pré-workout em cápsulas",
+   "60 cápsulas por pote",
+   "Aminoácidos e minerais",
+   "Fórmula exclusiva Kromus"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "thermo-burn",
+  "nome": "Thermo Burn Termogênico 3x1 150 g sabor Blue Ice",
+  "cat": "Termogênicos",
+  "tipo": "soluvel",
+  "kits": {
+   "2": 3,
+   "3": 4
+  },
+  "destaque": "Termogênico 3x1 · sabor Blue Ice",
+  "desc": "Thermo Burn é o termogênico 3x1 em pó da Kromus, sabor Blue Ice, para quem quer mais disposição no treino e na rotina. Pote de 150 g. Fórmula exclusiva Kromus.",
+  "sobre": [
+   "Dissolva uma porção em água, preferencialmente antes do treino, conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Contém cafeína ou estimulantes: não recomendado para gestantes, lactantes, crianças e pessoas sensíveis à cafeína. Não exceda a dose do rótulo."
+  ],
+  "para": "quem está em fase de definição e quer energia para manter a constância nos treinos, junto com alimentação equilibrada.",
+  "itens": [
+   "Termogênico 3x1 em pó",
+   "Sabor Blue Ice",
+   "Pote de 150 g",
+   "Fórmula exclusiva Kromus"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "thermo-shape",
+  "nome": "Thermo Shape Termogênico 3x1 150 g",
+  "cat": "Termogênicos",
+  "tipo": "soluvel",
+  "kits": {
+   "2": 3,
+   "3": 4
+  },
+  "destaque": "Termogênico 3x1 · 150 g",
+  "desc": "Thermo Shape é o termogênico 3x1 em pó da Kromus para quem busca disposição extra para treinar e manter o ritmo do dia. Pote de 150 g. Fórmula exclusiva Kromus.",
+  "sobre": [
+   "Dissolva uma porção em água antes do treino ou pela manhã, conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Contém cafeína ou estimulantes: não recomendado para gestantes, lactantes, crianças e pessoas sensíveis à cafeína. Não exceda a dose do rótulo."
+  ],
+  "para": "quem quer manter o foco na rotina de treinos e cuidados com o corpo.",
+  "itens": [
+   "Termogênico 3x1 em pó",
+   "Pote de 150 g",
+   "Uso diário",
+   "Fórmula exclusiva Kromus"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "power-slim",
+  "nome": "Power Slim Termogênico 150 g",
+  "cat": "Termogênicos",
+  "tipo": "soluvel",
+  "kits": {
+   "2": 3,
+   "3": 4
+  },
+  "destaque": "Termogênico em pó · 150 g",
+  "desc": "Power Slim é o termogênico em pó da Kromus para quem quer mais energia e disposição como apoio à rotina de exercícios e alimentação equilibrada. Pote de 150 g. Fórmula exclusiva Kromus.",
+  "sobre": [
+   "Dissolva uma porção em água, conforme o rótulo, de preferência pela manhã.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Contém cafeína ou estimulantes: não recomendado para gestantes, lactantes, crianças e pessoas sensíveis à cafeína. Não exceda a dose do rótulo."
+  ],
+  "para": "mulheres e homens que estão cuidando do corpo e querem mais pique para treinar.",
+  "itens": [
+   "Termogênico em pó",
+   "Pote de 150 g",
+   "Uso diário",
+   "Fórmula exclusiva Kromus"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "thermostrong",
+  "nome": "Thermostrong PeptiStrong 30 doses sabor Morango",
+  "cat": "Termogênicos",
+  "tipo": "soluvel",
+  "kits": {
+   "2": 3,
+   "3": 4
+  },
+  "destaque": "Tecnologia PeptiStrong · 30 doses",
+  "desc": "Thermostrong é o termogênico em pó da Kromus com tecnologia PeptiStrong, sabor morango, com 30 doses por pote. Fórmula exclusiva Kromus.",
+  "sobre": [
+   "Dissolva uma dose em água, conforme o rótulo.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Contém cafeína ou estimulantes: não recomendado para gestantes, lactantes, crianças e pessoas sensíveis à cafeína. Não exceda a dose do rótulo."
+  ],
+  "para": "quem busca energia e disposição para um estilo de vida ativo e saudável.",
+  "itens": [
+   "Tecnologia PeptiStrong",
+   "Sabor morango",
+   "30 doses",
+   "Fórmula exclusiva Kromus"
+  ],
+  "imgs": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
  }
 ]

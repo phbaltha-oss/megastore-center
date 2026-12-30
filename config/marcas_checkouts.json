@@ -435,5 +435,42 @@
   "3": "https://go.rxpay.com.br/checkout/d0E2aHNEbjNidHNjNnBKSUhETXJld2w1Ojc3NzI=",
   "4": "https://go.rxpay.com.br/checkout/d0E2aHNEbjNidHNjNnBKSUhETXJld2w1Ojc4MTA=",
   "5": "https://go.rxpay.com.br/checkout/d0E2aHNEbjNidHNjNnBKSUhETXJld2w1Ojc4MTE="
+ },
+ "burn-skull": {
+  "1": "https://go.rxpay.com.br/checkout/ZVloa0E5Mk9WcnBvV2VJSVV0c3lIM2RHOjc4MTI=",
+  "2": "https://go.rxpay.com.br/checkout/ZVloa0E5Mk9WcnBvV2VJSVV0c3lIM2RHOjc4MjY=",
+  "3": "https://go.rxpay.com.br/checkout/VWZNcHRMczNkZVFiRTRkcWhQRmZKWHlXOjc4MTM="
+ },
+ "volcano-boost": {
+  "1": "https://go.rxpay.com.br/checkout/R05uMUFoYkJaeGd0UjhsdkRuaHlhZWcxOjc4MTQ=",
+  "2": "https://go.rxpay.com.br/checkout/R05uMUFoYkJaeGd0UjhsdkRuaHlhZWcxOjc4Mjc=",
+  "3": "https://go.rxpay.com.br/checkout/a29zbWNtZ1lVcm1uVnBWc2p4dHROZXFHOjc4MTU="
+ },
+ "maxdrol": {
+  "1": "https://go.rxpay.com.br/checkout/U0FIRk5nUDNJdWt5NG1Xak5TaFg3QlZDOjc4MTY=",
+  "2": "https://go.rxpay.com.br/checkout/U0FIRk5nUDNJdWt5NG1Xak5TaFg3QlZDOjc4Mjg=",
+  "3": "https://go.rxpay.com.br/checkout/ZXVhanR4SVRUWUlYVjVxNkRmdnI1UlJTOjc4MTc=",
+  "4": "https://go.rxpay.com.br/checkout/ZXVhanR4SVRUWUlYVjVxNkRmdnI1UlJTOjc4Mjk=",
+  "5": "https://go.rxpay.com.br/checkout/ZXVhanR4SVRUWUlYVjVxNkRmdnI1UlJTOjc4MzA="
+ },
+ "thermo-burn": {
+  "1": "https://go.rxpay.com.br/checkout/RHJualBUajlLenZHSUhHb0NtNmJSNkQ5Ojc4MTg=",
+  "2": "https://go.rxpay.com.br/checkout/RHJualBUajlLenZHSUhHb0NtNmJSNkQ5Ojc4MzE=",
+  "3": "https://go.rxpay.com.br/checkout/elpGTXRScWJ1WXpqYjA3WXBzZnZlRjI1Ojc4MTk="
+ },
+ "thermo-shape": {
+  "1": "https://go.rxpay.com.br/checkout/Nkt5aU13M053QWRDcDIxbnJYNTFxOENnOjc4MjA=",
+  "2": "https://go.rxpay.com.br/checkout/Nkt5aU13M053QWRDcDIxbnJYNTFxOENnOjc4MzI=",
+  "3": "https://go.rxpay.com.br/checkout/cWZTSllOZWxNWjZ2cWZRTHVYc3Q3UE9JOjc4MjE="
+ },
+ "power-slim": {
+  "1": "https://go.rxpay.com.br/checkout/TnBNWDRSNjNxYmJveUlxaXY1eU1VM0RLOjc4MjI=",
+  "2": "https://go.rxpay.com.br/checkout/TnBNWDRSNjNxYmJveUlxaXY1eU1VM0RLOjc4MzM=",
+  "3": "https://go.rxpay.com.br/checkout/aTNxZnZtcVYwUE9nS0xTUFJoYmNBOG9COjc4MjM="
+ },
+ "thermostrong": {
+  "1": "https://go.rxpay.com.br/checkout/aURVRFdHSjJ2cU1hRk1uTklVNFFqZkQxOjc4MjQ=",
+  "2": "https://go.rxpay.com.br/checkout/aURVRFdHSjJ2cU1hRk1uTklVNFFqZkQxOjc4MzQ=",
+  "3": "https://go.rxpay.com.br/checkout/OGZjRG1vbzlDZVhwVnpqZHVOME56S2xlOjc4MjU="
  }
 }
