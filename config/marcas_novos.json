@@ -1,0 +1,511 @@
+[
+ {
+  "slug": "cintura-36",
+  "nome": "Cintura 36 60 cápsulas",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 4,
+   "3": 5,
+   "4": 6,
+   "5": 7
+  },
+  "destaque": "Rotina de cuidados com a alimentação · 60 cápsulas",
+  "desc": "Cintura 36 é o suplemento alimentar em cápsulas da Kromus pensado para fazer parte da rotina de quem está cuidando da alimentação e do peso. Cápsulas práticas, sem preparo e sem sabor, com fórmula exclusiva Kromus. Pote com 60 cápsulas.",
+  "sobre": [
+   "Modo de uso: 2 cápsulas ao dia, junto das refeições, com um copo de água. Não exceder a recomendação diária indicada na embalagem.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada e hábitos de vida saudáveis. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem está em processo de reeducação alimentar e quer um aliado prático no dia a dia.",
+  "itens": [
+   "60 cápsulas por pote",
+   "2 cápsulas ao dia",
+   "Fórmula exclusiva Kromus",
+   "Uso adulto"
+  ],
+  "cat": "Controle de peso",
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "seca-slim",
+  "nome": "Secaslim 60 cápsulas",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Linha controle de peso · 60 cápsulas",
+  "desc": "Secaslim faz parte da linha Controle de Peso Kromus: um suplemento alimentar em cápsulas para quem quer manter a disciplina com a alimentação e uma rotina mais equilibrada. Fórmula exclusiva Kromus, 60 cápsulas por pote.",
+  "sobre": [
+   "Uso diário, conforme a recomendação do rótulo. Funciona melhor como parte de uma rotina com alimentação equilibrada, hidratação e atividade física.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada e hábitos de vida saudáveis. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem está focado em hábitos mais saudáveis e quer um suplemento de uso simples para acompanhar a jornada.",
+  "itens": [
+   "60 cápsulas por pote",
+   "Uso diário conforme o rótulo",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "cat": "Controle de peso",
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "black-detox",
+  "nome": "Black Detox 60 cápsulas",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 4,
+   "3": 5,
+   "4": 6,
+   "5": 7
+  },
+  "destaque": "Sua rotina de bem-estar · 60 cápsulas",
+  "desc": "Black Detox é um suplemento alimentar em cápsulas da Kromus para quem quer começar o dia com mais leveza e manter o foco na alimentação. Fórmula exclusiva Kromus, em pote com 60 cápsulas.",
+  "sobre": [
+   "Basta seguir a recomendação diária do rótulo, de preferência sempre no mesmo horário para criar o hábito.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada e hábitos de vida saudáveis. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem busca uma rotina de bem-estar mais leve e organizada, aliada a uma alimentação equilibrada.",
+  "itens": [
+   "60 cápsulas por pote",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "cat": "Controle de peso",
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "fit-form",
+  "nome": "Fit Form 60 cápsulas",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 4,
+   "3": 5,
+   "4": 6,
+   "5": 7
+  },
+  "destaque": "Foco na forma · 60 cápsulas de 500 mg",
+  "desc": "Fit Form é o suplemento alimentar em cápsulas da Kromus para quem está cuidando da forma e quer constância na rotina. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg por pote.",
+  "sobre": [
+   "Consumir conforme a recomendação do rótulo, junto com uma alimentação equilibrada e prática regular de atividade física.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada e hábitos de vida saudáveis. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem treina ou está começando a se movimentar e quer cuidar da alimentação com mais disciplina.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário conforme o rótulo",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "cat": "Controle de peso",
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "redux-max",
+  "nome": "Redux Max 60 cápsulas",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 4,
+   "3": 5,
+   "4": 6,
+   "5": 7
+  },
+  "destaque": "Linha controle de peso · 60 cápsulas de 500 mg",
+  "desc": "Redux Max é um suplemento alimentar em cápsulas da linha Controle de Peso Kromus, criado para acompanhar quem leva a sério a mudança de hábitos. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Siga a recomendação diária indicada no rótulo. Resultados dependem de alimentação, hidratação e atividade física.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada e hábitos de vida saudáveis. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem decidiu mudar a rotina e quer um suplemento prático para seguir firme no plano.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "cat": "Controle de peso",
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6,
+   7
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "ultra-burn",
+  "nome": "Ultra Burn 60 cápsulas",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Para quem treina · 60 cápsulas de 500 mg",
+  "desc": "Ultra Burn é o suplemento alimentar em cápsulas da Kromus para quem combina treino e alimentação cuidadosa na busca pelos seus objetivos. Fórmula exclusiva Kromus, em pote com 60 cápsulas de 500 mg.",
+  "sobre": [
+   "Uso diário conforme o rótulo. Indicado para fazer parte de uma rotina ativa, com treino e alimentação equilibrada.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada e hábitos de vida saudáveis. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem tem uma rotina ativa de treinos e quer complementar os cuidados com a alimentação.",
+  "itens": [
+   "60 cápsulas de 500 mg",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "cat": "Controle de peso",
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "metabolic-1",
+  "nome": "Metabolic 1 60 cápsulas",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Rotina equilibrada · 60 cápsulas",
+  "desc": "Metabolic 1 é um suplemento alimentar em cápsulas da Kromus para quem quer manter uma rotina equilibrada de alimentação e bem-estar. Fórmula exclusiva Kromus, 60 cápsulas por pote.",
+  "sobre": [
+   "Consumir conforme a recomendação do rótulo, sempre acompanhado de alimentação equilibrada e boa hidratação.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada e hábitos de vida saudáveis. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "adultos que querem organizar melhor a rotina e cuidar do peso de forma consistente.",
+  "itens": [
+   "60 cápsulas por pote",
+   "Uso diário conforme o rótulo",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "cat": "Controle de peso",
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "formula-de-lyah",
+  "nome": "Fórmula de Lyah Multivitamínico A-Z 60 cápsulas",
+  "tipo": "capsulas",
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Multivitamínico de A a Z · 60 cápsulas de 500 mg",
+  "desc": "Fórmula de Lyah é o multivitamínico de A a Z da Kromus, em cápsulas de 500 mg, para complementar a alimentação de quem está ajustando a dieta e quer manter a rotina nutricional em dia. Pote com 60 cápsulas.",
+  "sobre": [
+   "Uso diário conforme o rótulo. Ideal para acompanhar uma fase de mudança de hábitos alimentares.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada e hábitos de vida saudáveis. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "mulheres e homens em reeducação alimentar que querem complementar a ingestão de vitaminas e minerais.",
+  "itens": [
+   "Multivitamínico de A a Z",
+   "60 cápsulas de 500 mg",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar em cápsulas"
+  ],
+  "cat": "Controle de peso",
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "slim-vita",
+  "nome": "Slim Vita Gotas 30 ml",
+  "tipo": "gotas",
+  "unidade": [
+   "frasco",
+   "frascos"
+  ],
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Em gotas · frasco de 30 ml",
+  "desc": "Slim Vita é o suplemento alimentar em gotas da linha Controle de Peso Kromus, para quem prefere a praticidade do conta-gotas no dia a dia. Fórmula exclusiva Kromus, em frasco de 30 ml.",
+  "sobre": [
+   "Dilua as gotas em água, conforme a recomendação do rótulo. Fácil de levar na bolsa e usar em qualquer lugar.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada e hábitos de vida saudáveis. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem não gosta de cápsulas e quer um aliado prático na rotina de cuidados com a alimentação.",
+  "itens": [
+   "Frasco de 30 ml com conta-gotas",
+   "Uso diário conforme o rótulo",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar líquido"
+  ],
+  "cat": "Controle de peso",
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "slug": "vitabolic",
+  "nome": "Vitabolic Gotas 30 ml",
+  "tipo": "gotas",
+  "unidade": [
+   "frasco",
+   "frascos"
+  ],
+  "kits": {
+   "2": 3,
+   "3": 4,
+   "4": 5,
+   "5": 6
+  },
+  "destaque": "Em gotas · frasco de 30 ml",
+  "desc": "Vitabolic é um suplemento alimentar em gotas da Kromus para quem quer cuidar da rotina alimentar com um hábito simples e rápido. Fórmula exclusiva Kromus, frasco de 30 ml com conta-gotas.",
+  "sobre": [
+   "Use conforme a recomendação do rótulo, diluído em água. Mantenha o frasco bem fechado, em local fresco e seco.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada e hábitos de vida saudáveis. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "adultos que buscam praticidade e querem um suplemento em gotas para acompanhar a reeducação alimentar.",
+  "itens": [
+   "Frasco de 30 ml com conta-gotas",
+   "Uso diário",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar líquido"
+  ],
+  "cat": "Controle de peso",
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5,
+   6
+  ]
+ },
+ {
+  "slug": "gelatifine",
+  "nome": "Gelatifine Colágeno com Fibras 150 g",
+  "tipo": "soluvel",
+  "kits": {
+   "2": 4,
+   "3": 5
+  },
+  "destaque": "Colágeno com fibras · pó solúvel 150 g",
+  "desc": "Gelatifine é o suplemento em pó solúvel da Kromus que combina colágeno e fibras, para preparar uma bebida prática no dia a dia. Pote de 150 g, fórmula exclusiva Kromus.",
+  "sobre": [
+   "Dissolva a porção indicada no rótulo em água ou na bebida de sua preferência. As fibras ajudam a compor uma alimentação equilibrada.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada e hábitos de vida saudáveis. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem quer incluir colágeno e fibras na rotina de forma gostosa e fácil, junto com uma alimentação equilibrada.",
+  "itens": [
+   "Colágeno com fibras",
+   "Pó solúvel",
+   "Pote de 150 g",
+   "Fórmula exclusiva Kromus"
+  ],
+  "cat": "Controle de peso",
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "sekaslim-shot",
+  "nome": "SekaSlim Shot 150 g",
+  "tipo": "soluvel",
+  "kits": {
+   "2": 4,
+   "3": 5
+  },
+  "destaque": "Shot em pó · pote de 150 g",
+  "desc": "SekaSlim Shot é um suplemento em pó solúvel da Kromus para preparar um shot rápido e saboroso, ideal para começar o dia na linha. Pote de 150 g, fórmula exclusiva Kromus.",
+  "sobre": [
+   "Misture a porção indicada no rótulo em água gelada e tome como um shot. Prático para a rotina corrida.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada e hábitos de vida saudáveis. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem quer um ritual simples pela manhã para manter o foco nos cuidados com a alimentação.",
+  "itens": [
+   "Pó solúvel para shot",
+   "Pote de 150 g",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar"
+  ],
+  "cat": "Controle de peso",
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "slim-detox",
+  "nome": "Slim Detox Pó Solúvel",
+  "tipo": "soluvel",
+  "kits": {
+   "2": 3,
+   "3": 4
+  },
+  "destaque": "Pó solúvel · bebida prática",
+  "desc": "Slim Detox é o suplemento em pó solúvel da Kromus para preparar uma bebida leve e refrescante no dia a dia. Fórmula exclusiva Kromus, fonte de antioxidantes conforme o rótulo.",
+  "sobre": [
+   "Dissolva a porção indicada no rótulo em água. Uma forma gostosa de reforçar a hidratação e manter a rotina.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada e hábitos de vida saudáveis. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem gosta de bebidas práticas e quer um hábito leve para acompanhar a alimentação equilibrada.",
+  "itens": [
+   "Pó solúvel",
+   "Bebida prática no dia a dia",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar"
+  ],
+  "cat": "Controle de peso",
+  "imgs": [
+   1,
+   2,
+   3,
+   4
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ },
+ {
+  "slug": "slim-shape",
+  "nome": "Slim Shape Pó Solúvel 150 g",
+  "tipo": "soluvel",
+  "kits": {
+   "2": 4,
+   "3": 5
+  },
+  "destaque": "Pó solúvel · pote de 150 g",
+  "desc": "Slim Shape é um suplemento em pó solúvel da Kromus para quem quer praticidade na rotina de cuidados com a forma. Pote de 150 g, fórmula exclusiva Kromus.",
+  "sobre": [
+   "Prepare a porção indicada no rótulo com água e consuma diariamente, junto com uma alimentação equilibrada.",
+   "Suplemento alimentar não substitui uma alimentação equilibrada e hábitos de vida saudáveis. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
+  ],
+  "para": "quem prefere suplementos em pó e quer um hábito diário simples para cuidar da forma.",
+  "itens": [
+   "Pó solúvel",
+   "Pote de 150 g",
+   "Fórmula exclusiva Kromus",
+   "Suplemento alimentar"
+  ],
+  "cat": "Controle de peso",
+  "imgs": [
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "unidade": [
+   "pote",
+   "potes"
+  ]
+ }
+]
