@@ -444,7 +444,7 @@ def sitemap():
     write('robots.txt', f'User-agent: *\nAllow: /\nDisallow: /obrigado/\nSitemap: {BASE}/sitemap.xml\n')
 
 # ---------------------------------------------------------------- loja inativa
-AVULSAS = [('secaslim', 'Secaslim', 'Kromus Suplementos'), ('serum-repair', 'Sérum Repair', 'Kyan Cosmetic Technology'), ('skincare-descomplicado', 'Skincare Descomplicado', 'Curso online'), ('bumbum-bombom', 'Bumbum Bombom', 'Kyan Cosmetic Technology')]
+AVULSAS = [('secaslim', 'Secaslim', 'Kromus Suplementos'), ('serum-repair', 'Sérum Repair', 'Kyan Cosmetic Technology'), ('skincare-descomplicado', 'Skincare Descomplicado', 'Curso online'), ('bumbum-bombom', 'Bumbum Bombom', 'Kyan Cosmetic Technology'), ('kromus', 'Kromus Suplementos', 'Loja de suplementos'), ('kyan', 'Kyan Cosmetic Technology', 'Loja de cosméticos')]
 
 def loja_inativa():
     """Loja desativada ("loja_ativa": false em config/loja.json): publica só as
@@ -483,10 +483,14 @@ def main():
     os.makedirs(OUT, exist_ok=True)
     shutil.copytree(os.path.join(ROOT, 'assets'), os.path.join(OUT, 'assets'))
     # Paginas de venda avulsas (ex.: assets/zerohair) tambem em /<nome>/
-    for avulsa in ('zerohair', 'secaslim', 'serum-repair', 'skincare-descomplicado', 'bumbum-bombom'):
+    for avulsa in ('zerohair', 'secaslim', 'serum-repair', 'skincare-descomplicado', 'bumbum-bombom', 'kromus', 'kyan'):
         zh = os.path.join(ROOT, 'assets', avulsa)
         if os.path.isdir(zh):
             shutil.copytree(zh, os.path.join(OUT, avulsa))
+    # Sites das marcas Kromus e Kyan (/kromus/ e /kyan/), gerados por scripts/marcas_gen.py
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import marcas_gen
+    marcas_gen.main(OUT)
     if LOJA.get('loja_ativa', True) is False:
         loja_inativa()
         return
