@@ -263,43 +263,6 @@
   ]
  },
  {
-  "slug": "formula-de-lyah",
-  "nome": "Fórmula de Lyah Multivitamínico A-Z 60 cápsulas",
-  "tipo": "capsulas",
-  "kits": {
-   "2": 3,
-   "3": 4,
-   "4": 5,
-   "5": 6
-  },
-  "destaque": "Multivitamínico de A a Z · 60 cápsulas de 500 mg",
-  "desc": "Fórmula de Lyah é o multivitamínico de A a Z da Kromus, em cápsulas de 500 mg, para complementar a alimentação de quem está ajustando a dieta e quer manter a rotina nutricional em dia. Pote com 60 cápsulas.",
-  "sobre": [
-   "Uso diário conforme o rótulo. Ideal para acompanhar uma fase de mudança de hábitos alimentares.",
-   "Suplemento alimentar não substitui uma alimentação equilibrada e hábitos de vida saudáveis. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
-  ],
-  "para": "mulheres e homens em reeducação alimentar que querem complementar a ingestão de vitaminas e minerais.",
-  "itens": [
-   "Multivitamínico de A a Z",
-   "60 cápsulas de 500 mg",
-   "Fórmula exclusiva Kromus",
-   "Suplemento alimentar em cápsulas"
-  ],
-  "cat": "Controle de peso",
-  "imgs": [
-   1,
-   2,
-   3,
-   4,
-   5,
-   6
-  ],
-  "unidade": [
-   "pote",
-   "potes"
-  ]
- },
- {
   "slug": "slim-vita",
   "nome": "Slim Vita Gotas 30 ml",
   "tipo": "gotas",
@@ -540,43 +503,6 @@
    5,
    6,
    7
-  ],
-  "unidade": [
-   "pote",
-   "potes"
-  ]
- },
- {
-  "slug": "100dor",
-  "nome": "100Dor 60 cápsulas",
-  "cat": "Articulações",
-  "tipo": "capsulas",
-  "kits": {
-   "2": 3,
-   "3": 4,
-   "4": 5,
-   "5": 6
-  },
-  "destaque": "Linha articulações · 60 cápsulas",
-  "desc": "100Dor é o suplemento alimentar em cápsulas da linha Articulações Kromus, para quem quer incluir o cuidado com as articulações e a mobilidade na rotina. Fórmula exclusiva Kromus, 60 cápsulas.",
-  "sobre": [
-   "Uso diário conforme a recomendação do rótulo.",
-   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Gestantes, lactantes e pessoas em tratamento de saúde devem consultar um profissional antes do consumo."
-  ],
-  "para": "adultos que querem manter a mobilidade e cuidar das articulações como parte de uma vida ativa.",
-  "itens": [
-   "60 cápsulas de 500 mg",
-   "Uso diário",
-   "Fórmula exclusiva Kromus",
-   "Suplemento alimentar em cápsulas"
-  ],
-  "imgs": [
-   1,
-   2,
-   3,
-   4,
-   5,
-   6
   ],
   "unidade": [
    "pote",
@@ -2058,43 +1984,6 @@
    2,
    3,
    4
-  ],
-  "unidade": [
-   "pote",
-   "potes"
-  ]
- },
- {
-  "slug": "iron-man",
-  "nome": "Iron Man 60 cápsulas",
-  "cat": "Bem-estar Masculino",
-  "tipo": "capsulas",
-  "kits": {
-   "2": 3,
-   "3": 4,
-   "4": 5,
-   "5": 6
-  },
-  "destaque": "Energia e foco · 60 cápsulas",
-  "desc": "Iron Man é o suplemento alimentar em cápsulas da Kromus para o homem que quer energia, foco e resistência na rotina. Fórmula exclusiva Kromus, 60 cápsulas de 500 mg.",
-  "sobre": [
-   "Uso diário conforme o rótulo.",
-   "Suplemento alimentar não substitui uma alimentação equilibrada nem o acompanhamento médico. Pessoas em tratamento de saúde, com pressão alta ou problemas cardíacos devem consultar um profissional antes do consumo."
-  ],
-  "para": "homens ativos que treinam, trabalham muito e querem manter o ritmo.",
-  "itens": [
-   "60 cápsulas de 500 mg",
-   "Uso diário",
-   "Fórmula exclusiva Kromus",
-   "Suplemento alimentar em cápsulas"
-  ],
-  "imgs": [
-   1,
-   2,
-   3,
-   4,
-   5,
-   6
   ],
   "unidade": [
    "pote",
